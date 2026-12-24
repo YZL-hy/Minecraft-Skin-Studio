@@ -4,7 +4,11 @@
 
 **v1.1.0** · 单文件构建 **274,004 bytes** · SHA-256 `a06d9dfc1861e21deb96803793640af9772483aca8bc2160329a37af21c72f50`
 
+**在线预览**：[GitHub Pages](https://yzl-hy.github.io/Minecraft-Skin-Studio/) · **发布版本**：[v1.1.0 Release](https://github.com/YZL-hy/Minecraft-Skin-Studio/releases/tag/v1.1.0) · **许可证**：[MIT](LICENSE)
+
 > 编辑与导出完全在浏览器本地完成，不上传账号、不保存任何用户凭据。只有“在线加载”需要本地启动器代理，且需要网络。
+>
+> GitHub Pages 在线预览是纯静态托管，不运行本地服务：官网会改用 PlayerDB 镜像，LittleSkin 不可用；需要直连 Mojang / LittleSkin 时请使用本地启动器。
 
 | 2D 展开图 + 3D 预览 | HSV / RGB 精细调色盘 |
 |:---:|:---:|
@@ -41,7 +45,16 @@
 
 ## 快速开始
 
-### 方式 A：Windows 一键启动（推荐，在线加载可用）
+### 在线预览（GitHub Pages，免安装）
+
+打开 **<https://yzl-hy.github.io/Minecraft-Skin-Studio/>**，会自动进入成品编辑器。该预览由 GitHub Pages 纯静态托管，不运行 `server.py`：
+
+- 可以加载内置示例、编辑、撤销、导出 PNG，以及加载本地 PNG；
+- “官网”会自动改用 PlayerDB 镜像；
+- “LittleSkin”不可用；
+- 需要直连 Mojang / LittleSkin 时，请使用下面的 Windows 启动器。
+
+### Windows 一键启动（推荐，在线加载可用）
 
 1. 安装 **Python 3**（运行时只用标准库，无需 `pip install`；实测 3.15.2）。
 2. 双击 [`MC皮肤工坊/启动皮肤工坊.bat`](MC皮肤工坊/启动皮肤工坊.bat)。
@@ -50,15 +63,15 @@
 
 启动器不会注册后台服务、计划任务或开机自启项，也不会自动下载/安装任何东西。
 
-### 方式 B：直接打开（离线编辑）
+### 直接打开（离线编辑）
 
 直接打开 [`MC皮肤工坊/MC皮肤工坊.html`](MC皮肤工坊/MC皮肤工坊.html) 即可离线编辑、撤销、导出 PNG。此时：
 
 - “官网”会改用 PlayerDB 镜像；
 - “LittleSkin”不可用，页面会明确提示；
-- 需要官网 / LittleSkin 直连时，请改用方式 A。
+- 需要官网 / LittleSkin 直连时，请改用 Windows 启动器。
 
-### 方式 C：命令行（Windows / macOS / Linux）
+### 命令行（Windows / macOS / Linux）
 
 ```bash
 # 在仓库根目录；Linux/macOS 用 python3
@@ -93,8 +106,10 @@ python "MC皮肤工坊/server.py" --port 8765 --no-open
 | [`dev/`](dev) | 可维护源码：`index.template.html`、`app.css`、分模块 `js/*.js`、`build.py` 与开发期探究脚本 |
 | [`design/`](design) | 原创示例皮肤“苔原旅人”的设计说明、生成脚本与预览图 |
 | [`qa/`](qa) | 零第三方依赖的 CDP 测试基础设施、测试贴图、验收报告与截图 |
+| [`index.html`](index.html)、`.nojekyll` | GitHub Pages 在线预览入口（自动跳转到成品编辑器）；`.nojekyll` 关闭 Jekyll 处理 |
+| [`LICENSE`](LICENSE) | MIT 许可证全文 |
 
-`MC皮肤工坊/` 是可直接使用的成品；`dev/` 是它的源码。页面构建时会把 `design/demo-skin.png` 的原始 RGBA 内嵌进单文件 HTML。
+`MC皮肤工坊/` 是可直接使用的成品；`dev/` 是它的源码。页面构建时会把 `design/demo-skin.png` 的原始 RGBA 内嵌进单文件 HTML。`index.html` 只负责把 Pages 首页跳转到 `MC皮肤工坊/MC皮肤工坊.html`，不是第二个编辑器。
 
 ---
 
@@ -149,6 +164,7 @@ node qa/smoke.mjs --url "MC皮肤工坊/MC皮肤工坊.html" --fail-on-error --n
 - 仅支持 64×64 与 64×32 皮肤；128×128 高清皮肤不支持。64×32 导入会补齐并升级为 64×64。
 - 以桌面 Chrome / Edge + 鼠标为主。触屏使用 Pointer Events，可绘制，但 3D 旋转/缩放、右键平移与触屏长按等未做真机验收；Firefox / Safari 未做完整验收。
 - 在线加载依赖本地启动器与 Mojang / LittleSkin / PlayerDB 的公开接口；第三方接口的可用性、限流与变更不受本项目控制。直接打开 HTML 时 LittleSkin 不可用。
+- [GitHub Pages 在线预览](https://yzl-hy.github.io/Minecraft-Skin-Studio/)为纯静态托管，不运行本地服务：官网走 PlayerDB 镜像，LittleSkin 不可用；完整在线加载请使用本地启动器。草稿保存在浏览器 `localStorage`，并按访问地址（含端口）隔离，因此 Pages 预览与本地启动器不会自动同步草稿。
 - 草稿（`mc-skin-studio:draft:v1`）与调色偏好（`mc-skin-studio:color-prefs:v1`）保存在浏览器 `localStorage`，按浏览器 + 访问地址（含端口）隔离，不跨设备同步；清除站点数据会丢失。更改启动端口后旧端口草稿不会自动出现。
 - 自定义颜色只在调色对话框内维护，最多 24 个；不会替换工具栏的 30 个预设 / 最近颜色。调色预览显示不透明色，叠加层不透明度仍由工具栏滑杆控制。
 - `Tab` 接管画布/按钮上的前进焦点；需要键盘反向遍历用 `Shift + Tab`，输入框、下拉框、弹窗与“手臂布局”菜单内保留原生 Tab。
@@ -158,7 +174,7 @@ node qa/smoke.mjs --url "MC皮肤工坊/MC皮肤工坊.html" --fail-on-error --n
 
 ## 许可证与声明
 
-- **许可证**：本仓库暂未添加开源许可证，默认保留所有权利。如希望以 MIT 等许可证开放，欢迎通过 GitHub Issues 联系作者。
+- **许可证**：本项目采用 [MIT License](LICENSE)，Copyright (c) 2026 YZL-hy。你可以自由使用、修改、分发、商用和闭源再发布，只需在所有副本或重要部分中保留版权声明与许可证文本；软件按“原样”提供，不含任何担保。
 - **作者**：[@YZL-hy](https://github.com/YZL-hy)。
 - **非官方项目**：本项目与 Mojang Studios / Microsoft 无关联，也未获其认可或赞助。Minecraft 名称及相关权利归其权利人所有。
 - **素材**：内置示例皮肤“苔原旅人”、设计图与测试贴图为项目内原创生成；在线查询与纹理来自 Mojang / LittleSkin / PlayerDB 的公开接口，其内容归各自权利人所有。
