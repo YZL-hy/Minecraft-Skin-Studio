@@ -1,0 +1,307 @@
+{
+  "playerdb": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "official",
+        "label": "官网",
+        "name": "Notch"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:12",
+      "skinName": "Notch",
+      "skinBadge": "官网",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toasts": [
+      "已载入官网皮肤：Notch（旧版 64×32 已补齐左肢并升级为 64×64；清理 384 个叠加层底色像素）"
+    ]
+  },
+  "alphaPick": {
+    "part": "head",
+    "layer": "overlay",
+    "face": "front",
+    "tx": 40,
+    "ty": 14
+  },
+  "alphaPaint": {
+    "px": [
+      0,
+      255,
+      255,
+      128
+    ],
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "overlay",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00FFFF",
+      "opacity": 0.5,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": {
+        "part": "head",
+        "layer": "overlay",
+        "face": "front",
+        "tx": 40,
+        "ty": 14,
+        "source": "3d"
+      },
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:12",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "头部 · 正面 · 叠加层 · (40, 14) · 50%",
+      "modal": null
+    }
+  },
+  "eyedrop": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "overlay",
+      "tool": "eyedropper",
+      "brushSize": 1,
+      "colorHex": "#00FFFF",
+      "opacity": 0.5019607843137255,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": {
+        "part": "head",
+        "layer": "overlay",
+        "face": "front",
+        "tx": 40,
+        "ty": 14,
+        "source": "3d"
+      },
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:12",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "头部 · 正面 · 叠加层 · (40, 14) · 50%",
+      "modal": null
+    },
+    "px": [
+      0,
+      255,
+      255,
+      128
+    ]
+  },
+  "eraseOverlay": {
+    "px": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "undo": 2
+  },
+  "ctrlWheel": {
+    "loaded": true,
+    "model": "classic",
+    "armLayout": "classic",
+    "armAutoConvert": false,
+    "layer": "base",
+    "tool": "eraser",
+    "brushSize": 1,
+    "colorHex": "#00FFFF",
+    "opacity": 0.5019607843137255,
+    "mirrorMode": "off",
+    "guide": true,
+    "showOverlay": false,
+    "overlayHighlight": true,
+    "zoom2d": 1,
+    "pan2d": {
+      "x": 0,
+      "y": 0
+    },
+    "view3d": {
+      "yaw": -0.48,
+      "pitch": 0.18,
+      "dist": 78
+    },
+    "source": {
+      "kind": "demo",
+      "label": "示例",
+      "name": "苔原旅人"
+    },
+    "hover": {
+      "part": "body",
+      "layer": "base",
+      "face": "left",
+      "tx": 31,
+      "ty": 31,
+      "source": "2d"
+    },
+    "undo": 2,
+    "redo": 0,
+    "dirty": false,
+    "apiMode": "browser",
+    "autoSaveEnabled": true,
+    "saveState": "idle",
+    "webglOK": true,
+    "saveText": "草稿已保存 12-21 22:12",
+    "skinName": "苔原旅人",
+    "skinBadge": "示例",
+    "hoverInfo": "躯干 · 左侧 · 基础层 · (31, 31)",
+    "modal": null
+  },
+  "beforeReset": {
+    "yaw": 0.27,
+    "pitch": 0.30000000000000004,
+    "dist": 78
+  },
+  "afterDblReset": {
+    "yaw": -0.48,
+    "pitch": 0.18,
+    "dist": 78
+  },
+  "nonPngError": "不是有效的 PNG 文件，请选择 64×64 或 64×32 的皮肤 PNG。",
+  "bigPngError": "图片尺寸为 1152×1108，仅支持 64×64 或 64×32。",
+  "unusedClick": {
+    "toasts": [
+      "当前模型不读取这个区域，无法绘制。"
+    ],
+    "undo": 0
+  },
+  "localAfterError": {
+    "loaded": true,
+    "model": "classic",
+    "armLayout": "classic",
+    "armAutoConvert": false,
+    "layer": "base",
+    "tool": "brush",
+    "brushSize": 1,
+    "colorHex": "#E8B88F",
+    "opacity": 1,
+    "mirrorMode": "off",
+    "guide": true,
+    "showOverlay": false,
+    "overlayHighlight": true,
+    "zoom2d": 1,
+    "pan2d": {
+      "x": 0,
+      "y": 0
+    },
+    "view3d": {
+      "yaw": -0.48,
+      "pitch": 0.18,
+      "dist": 78
+    },
+    "source": {
+      "kind": "local",
+      "label": "本地",
+      "name": "slim-markers"
+    },
+    "hover": null,
+    "undo": 0,
+    "redo": 0,
+    "dirty": false,
+    "apiMode": "browser",
+    "autoSaveEnabled": true,
+    "saveState": "idle",
+    "webglOK": true,
+    "saveText": "草稿已保存 12-21 22:12",
+    "skinName": "slim-markers",
+    "skinBadge": "本地",
+    "hoverInfo": "在模型上移动查看对应像素",
+    "modal": null
+  },
+  "errors": [
+    {
+      "type": "error",
+      "text": "load local failed Error: 图片尺寸为 1152×1108，仅支持 64×64 或 64×32。\n    at decodeImageBlob (file:///C:/path/to/workspace/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html:3658:13)\n    at async loadLocalFile (file:///C:/path/to/workspace/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html:3714:21)",
+      "args": [
+        "load local failed",
+        "Error: 图片尺寸为 1152×1108，仅支持 64×64 或 64×32。\n    at decodeImageBlob (file:///C:/path/to/workspace/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html:3658:13)\n    at async loadLocalFile (file:///C:/path/to/workspace/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html:3714:21)"
+      ],
+      "url": "file:///C:/path/to/workspace/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+      "line": 3730,
+      "column": 13,
+      "at": 1797862374140
+    }
+  ]
+}

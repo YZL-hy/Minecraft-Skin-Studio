@@ -1,0 +1,12 @@
+✔ 静态工具：normalizeUrl / parseCli / resolveKey (1ms)
+✔ launch(mock)：启动/随机端口/导航/等待/evaluate/网络/截图/关闭/清理 (1101ms)
+✔ 鼠标/滚轮/键盘/文件输入（含事件补发与错误路径） (769ms)
+✔ setFileInput 回读兜底：应用在 change 后清空 input.value 时仍返回设置的文件 (981ms)
+✔ 事件/错误/对话框/超时/恢复：console、pageerror、Log、dismiss & accept、导航失败 (3053ms)
+✔ Browser.close 无响应：兜底杀进程树 + 清理 profile/端口 (3939ms)
+✔ CLI（--attach）：全动作流程、JSON summary、fail-on-error、accept-dialogs、错误路径、help (2933ms)
+✔ smoke.mjs（--attach mock）：初始截图/页面信息/安全选点/鼠标滚轮探测/console/退出码 (2426ms)
+✔ fixtures manifest/sha256 与测试页文件完整性 (3ms)
+
+自测完成：9/9 通过，0 失败；报告：C:\path\to\workspace\qa\out\selftest-report.json
+提示：以上为 mock CDP 协议/CLI/进程清理自测；真实 Chrome 与 WebGL 需运行 qa/smoke.mjs 与 qa/webgl-check.mjs（见 qa/README.md）。

@@ -1,0 +1,56 @@
+{
+  "harness": "qa/selftest.mjs",
+  "version": "1.0.0",
+  "startedAt": "2026-12-21T14:11:23.494Z",
+  "mode": "mock-cdp (qa/tests/mock-browser.mjs) — 不验证真实 Chrome/WebGL",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "results": [
+    {
+      "name": "静态工具：normalizeUrl / parseCli / resolveKey",
+      "ok": true,
+      "ms": 1
+    },
+    {
+      "name": "launch(mock)：启动/随机端口/导航/等待/evaluate/网络/截图/关闭/清理",
+      "ok": true,
+      "ms": 1101
+    },
+    {
+      "name": "鼠标/滚轮/键盘/文件输入（含事件补发与错误路径）",
+      "ok": true,
+      "ms": 769
+    },
+    {
+      "name": "setFileInput 回读兜底：应用在 change 后清空 input.value 时仍返回设置的文件",
+      "ok": true,
+      "ms": 981
+    },
+    {
+      "name": "事件/错误/对话框/超时/恢复：console、pageerror、Log、dismiss & accept、导航失败",
+      "ok": true,
+      "ms": 3053
+    },
+    {
+      "name": "Browser.close 无响应：兜底杀进程树 + 清理 profile/端口",
+      "ok": true,
+      "ms": 3939
+    },
+    {
+      "name": "CLI（--attach）：全动作流程、JSON summary、fail-on-error、accept-dialogs、错误路径、help",
+      "ok": true,
+      "ms": 2933
+    },
+    {
+      "name": "smoke.mjs（--attach mock）：初始截图/页面信息/安全选点/鼠标滚轮探测/console/退出码",
+      "ok": true,
+      "ms": 2426
+    },
+    {
+      "name": "fixtures manifest/sha256 与测试页文件完整性",
+      "ok": true,
+      "ms": 3
+    }
+  ]
+}

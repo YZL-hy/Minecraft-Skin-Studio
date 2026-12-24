@@ -1,0 +1,216 @@
+{
+  "ok": true,
+  "harness": {
+    "name": "qa/smoke.mjs",
+    "version": "1.0.0"
+  },
+  "url": "http://127.0.0.1:8899/",
+  "finalUrl": "http://127.0.0.1:8899/",
+  "title": "苔原旅人 · 皮肤工坊",
+  "browser": {
+    "name": "chrome",
+    "product": "Chrome/158.0.8127.109",
+    "pid": 118620,
+    "port": 59390,
+    "owned": true,
+    "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1,
+    "mobile": false
+  },
+  "waits": [],
+  "screenshot": {
+    "path": "C:\\path\\to\\workspace\\qa\\out\\app-frozen-initial.png",
+    "bytes": 362143,
+    "width": 1440,
+    "height": 900,
+    "format": "png"
+  },
+  "pageInfo": {
+    "title": "苔原旅人 · 皮肤工坊",
+    "readyState": "complete",
+    "innerWidth": 1440,
+    "innerHeight": 900,
+    "bodyScrollHeight": 900,
+    "canvasCount": 3,
+    "visibleCanvasCount": 3,
+    "buttonCount": 67,
+    "linkCount": 0,
+    "inputCount": 10,
+    "bodyTextLength": 290
+  },
+  "mouse": {
+    "tested": true,
+    "ok": true,
+    "point": {
+      "x": 720,
+      "y": 135
+    },
+    "pointMethod": "grid",
+    "pointTarget": "h2#title3d",
+    "pointInteractive": false,
+    "clickAttempted": true,
+    "clickSkipped": false,
+    "checks": {
+      "mousemove": true,
+      "wheel": true,
+      "mousedown": true,
+      "mouseup": true,
+      "click": true
+    },
+    "counts": {
+      "mousemove": 7,
+      "mousedown": 1,
+      "mouseup": 1,
+      "click": 1,
+      "wheel": 2
+    },
+    "last": {
+      "mousemove": {
+        "x": 720,
+        "y": 135,
+        "button": 0,
+        "buttons": 0,
+        "target": "title3d"
+      },
+      "mousedown": {
+        "x": 720,
+        "y": 135,
+        "button": 0,
+        "buttons": 1,
+        "target": "title3d"
+      },
+      "mouseup": {
+        "x": 720,
+        "y": 135,
+        "button": 0,
+        "buttons": 0,
+        "target": "title3d"
+      },
+      "click": {
+        "x": 720,
+        "y": 135,
+        "button": 0,
+        "buttons": 0,
+        "target": "title3d"
+      },
+      "wheel": {
+        "x": 720,
+        "y": 135,
+        "button": 0,
+        "buttons": 0,
+        "deltaY": -120,
+        "target": "title3d"
+      }
+    }
+  },
+  "console": [],
+  "pageErrors": [],
+  "dialogs": [],
+  "logs": [
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863325900
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863326754
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863326780
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863326805
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400] GL_INVALID_OPERATION: glBlitFramebufferANGLE: Blit feedback loop: the read and draw framebuffers are the same.",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863327629
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x192400621400] GL_INVALID_OPERATION: glBlitFramebufferANGLE: Blit feedback loop: the read and draw framebuffers are the same.",
+      "url": "http://127.0.0.1:8899/",
+      "line": null,
+      "stackTrace": null,
+      "at": 1797863327903
+    }
+  ],
+  "network": {
+    "requestCount": 3,
+    "responseCount": 3,
+    "failedRequests": [],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8899/",
+        "resourceType": "Document"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8899/api/health",
+        "resourceType": "Fetch"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8899/favicon.ico",
+        "resourceType": "Other"
+      }
+    ]
+  },
+  "errorChecks": {
+    "pageErrorCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "failedRequestCount": 0,
+    "hasErrors": false
+  },
+  "failedByErrors": false,
+  "mouseFailed": false,
+  "cleanup": {
+    "owned": true,
+    "browserCloseRequested": true,
+    "pageBrowserCloseRequested": false,
+    "killed": false,
+    "exited": true,
+    "exitCode": 0,
+    "signal": null,
+    "profileDir": "C:\\path\\to\\workspace\\qa\\tmp\\profile-1797863324586-1c27b7",
+    "profileRemoved": true,
+    "profileKept": false,
+    "disconnected": false
+  },
+  "durationMs": 3937,
+  "exitCode": 0,
+  "reportPath": "C:\\path\\to\\workspace\\qa\\out\\app-frozen-report.json"
+}

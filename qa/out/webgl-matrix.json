@@ -1,0 +1,1178 @@
+{
+  "harness": {
+    "name": "qa/webgl-check.mjs",
+    "version": "1.0.0"
+  },
+  "page": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+  "browsers": [
+    "chrome"
+  ],
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v24.21.0",
+    "cwd": "C:\\path\\to\\workspace"
+  },
+  "startedAt": "2026-12-21T14:04:08.079Z",
+  "durationMs": 10436,
+  "summary": {
+    "anyOk": true,
+    "anyLaunched": true,
+    "workingConfigs": [
+      {
+        "browser": "chrome",
+        "config": "default-webgl-flags",
+        "extraArgs": [],
+        "webglFlags": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "no-webgl-flags",
+        "extraArgs": [],
+        "webglFlags": false,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "swiftshader-only",
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader"
+        ],
+        "webglFlags": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "angle-swiftshader-ignore-blocklist",
+        "extraArgs": [
+          "--use-gl=angle",
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--ignore-gpu-blocklist"
+        ],
+        "webglFlags": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "swiftshader-plus-disable-gpu",
+        "extraArgs": [
+          "--disable-gpu"
+        ],
+        "webglFlags": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "enable-unsafe-only",
+        "extraArgs": [
+          "--enable-unsafe-swiftshader"
+        ],
+        "webglFlags": false,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "primary": "webgl2"
+      },
+      {
+        "browser": "chrome",
+        "config": "swiftshader-no-gpu-sandbox",
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--disable-gpu-sandbox"
+        ],
+        "webglFlags": false,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "primary": "webgl2"
+      }
+    ],
+    "testedConfigs": [
+      {
+        "id": "default-webgl-flags",
+        "label": "默认（SwiftShader 三件套：--use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist）",
+        "webglFlags": true,
+        "extraArgs": []
+      },
+      {
+        "id": "no-webgl-flags",
+        "label": "不加任何 WebGL flag（对照）",
+        "webglFlags": false,
+        "extraArgs": []
+      },
+      {
+        "id": "swiftshader-only",
+        "label": "仅 --use-angle=swiftshader --enable-unsafe-swiftshader",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader"
+        ]
+      },
+      {
+        "id": "angle-swiftshader-ignore-blocklist",
+        "label": "--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-gl=angle",
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--ignore-gpu-blocklist"
+        ]
+      },
+      {
+        "id": "swiftshader-plus-disable-gpu",
+        "label": "默认三件套 + --disable-gpu",
+        "webglFlags": true,
+        "extraArgs": [
+          "--disable-gpu"
+        ]
+      },
+      {
+        "id": "enable-unsafe-only",
+        "label": "仅 --enable-unsafe-swiftshader（对照）",
+        "webglFlags": false,
+        "extraArgs": [
+          "--enable-unsafe-swiftshader"
+        ]
+      },
+      {
+        "id": "swiftshader-no-gpu-sandbox",
+        "label": "--use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-sandbox",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--disable-gpu-sandbox"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "browser": "chrome",
+      "config": "default-webgl-flags",
+      "label": "默认（SwiftShader 三件套：--use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist）",
+      "webglFlags": true,
+      "extraArgs": [],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "unmaskedVendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 8192,
+        "maxViewportDims": [
+          8192,
+          8192
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 372.8,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-default-webgl-flags.png",
+        "bytes": 41143,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x36340061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861849101
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x36340061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861849101
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x36340061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861849101
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x36340061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861849101
+        }
+      ],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-default-webgl-flags",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1563,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "no-webgl-flags",
+      "label": "不加任何 WebGL flag（对照）",
+      "webglFlags": false,
+      "extraArgs": [],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "unmaskedVendor": "Google Inc. (NVIDIA)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 16384,
+        "maxViewportDims": [
+          32767,
+          32767
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 358.6,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-no-webgl-flags.png",
+        "bytes": 41022,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-no-webgl-flags",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1546,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-only",
+      "label": "仅 --use-angle=swiftshader --enable-unsafe-swiftshader",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader"
+      ],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "unmaskedVendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 8192,
+        "maxViewportDims": [
+          8192,
+          8192
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 368.7,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-swiftshader-only.png",
+        "bytes": 41143,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xb3c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861852266
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xb3c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861852266
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xb3c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861852267
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xb3c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861852267
+        }
+      ],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-only",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1604,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "angle-swiftshader-ignore-blocklist",
+      "label": "--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--ignore-gpu-blocklist"
+      ],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "unmaskedVendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 8192,
+        "maxViewportDims": [
+          8192,
+          8192
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 394.8,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-angle-swiftshader-ignore-blocklist.png",
+        "bytes": 41143,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x260c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861853762
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x260c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861853762
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x260c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861853762
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x260c0061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861853762
+        }
+      ],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-angle-swiftshader-ignore-blocklist",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1517,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-plus-disable-gpu",
+      "label": "默认三件套 + --disable-gpu",
+      "webglFlags": true,
+      "extraArgs": [
+        "--disable-gpu"
+      ],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "unmaskedVendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 8192,
+        "maxViewportDims": [
+          8192,
+          8192
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 28.9,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-swiftshader-plus-disable-gpu.png",
+        "bytes": 40803,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xf3400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861854970
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xf3400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861854976
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xf3400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861854976
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0xf3400621400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861854976
+        }
+      ],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-plus-disable-gpu",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1114,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "enable-unsafe-only",
+      "label": "仅 --enable-unsafe-swiftshader（对照）",
+      "webglFlags": false,
+      "extraArgs": [
+        "--enable-unsafe-swiftshader"
+      ],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "unmaskedVendor": "Google Inc. (NVIDIA)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 16384,
+        "maxViewportDims": [
+          32767,
+          32767
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 160.5,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-enable-unsafe-only.png",
+        "bytes": 41022,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-enable-unsafe-only",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1425,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-no-gpu-sandbox",
+      "label": "--use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-sandbox",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--disable-gpu-sandbox"
+      ],
+      "ok": true,
+      "launched": true,
+      "result": {
+        "ok": true,
+        "ready": true,
+        "primary": "webgl2",
+        "contexts": {
+          "webgl2": true,
+          "webgl": true,
+          "experimental": true,
+          "primary-type": "webgl2"
+        },
+        "contextCreationErrors": [],
+        "renderer": "WebKit WebGL",
+        "vendor": "WebKit",
+        "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "unmaskedVendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "maxTextureSize": 8192,
+        "maxViewportDims": [
+          8192,
+          8192
+        ],
+        "contextAttributes": {
+          "alpha": false,
+          "antialias": false,
+          "depth": false,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "default",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": true,
+          "stencil": false,
+          "xrCompatible": false
+        },
+        "contextLost": false,
+        "shaderCompiled": true,
+        "programLinked": true,
+        "textureUploaded": true,
+        "drawOk": true,
+        "glError": 0,
+        "quadrants": {
+          "bottom-left": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "bottom-right": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "top-left": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "top-right": [
+            255,
+            255,
+            0,
+            255
+          ],
+          "center": [
+            255,
+            255,
+            0,
+            255
+          ]
+        },
+        "distinctColors": 4,
+        "nonBlackSamples": 5,
+        "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+        "errors": [],
+        "elapsedMs": 369.4,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+      },
+      "screenshot": {
+        "path": "C:\\path\\to\\workspace\\qa\\out\\webgl\\chrome-swiftshader-no-gpu-sandbox.png",
+        "bytes": 41143,
+        "width": 1280,
+        "height": 800
+      },
+      "console": [],
+      "pageErrors": [],
+      "logs": [
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x35c40061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861857927
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x35c40061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861857927
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x35c40061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861857927
+        },
+        {
+          "level": "warning",
+          "source": "rendering",
+          "text": "[.WebGL-0x35c40061f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+          "line": 63,
+          "stackTrace": null,
+          "at": 1797861857927
+        }
+      ],
+      "cleanup": {
+        "owned": true,
+        "browserCloseRequested": true,
+        "pageBrowserCloseRequested": false,
+        "killed": false,
+        "exited": true,
+        "exitCode": 0,
+        "signal": null,
+        "profileDir": "C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-no-gpu-sandbox",
+        "profileRemoved": true,
+        "profileKept": false,
+        "disconnected": false
+      },
+      "error": null,
+      "durationMs": 1666,
+      "browserInfo": {
+        "name": "chrome",
+        "product": "Chrome/158.0.8127.109",
+        "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    }
+  ]
+}

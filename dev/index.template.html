@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0d12">
+<meta name="description" content="Minecraft 皮肤工坊：加载官网、LittleSkin 或本地皮肤，在 2D 展开图与 3D 模型上同步绘制，支持经典/纤细模型、叠加层幽灵高亮、镜像、油漆桶、草稿与 PNG 导出。">
+<title>皮肤工坊 · Minecraft Skin Studio</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-brush" viewBox="0 0 24 24"><path d="M15.3 4.7l4 4"/><path d="M16 4l3.2 3.2a1.6 1.6 0 010 2.3L9.6 19.1 5 20l.9-4.6L15.5 4.8a.7.7 0 01.5-.2z"/><path d="M6.4 15.5l2.1 2.1"/></symbol>
+  <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M8.7 19.5l-4.2-4.2a1.7 1.7 0 010-2.4L13.3 4.2a1.7 1.7 0 012.4 0l4.1 4.1a1.7 1.7 0 010 2.4l-8.8 8.8z"/><path d="M8.7 19.5H20"/><path d="M8.6 9.6l5.8 5.8"/></symbol>
+  <symbol id="i-bucket" viewBox="0 0 24 24"><path d="M4.8 11.4l6.2-6.2 7.2 7.2-6.2 6.2a2 2 0 01-2.8 0l-4.4-4.4a2 2 0 010-2.8z"/><path d="M13.8 5.8L16 3.6"/><path d="M19.1 14.2c.8 1.2 1.4 2.2 1.4 3a1.8 1.8 0 11-3.6 0c0-.8.6-1.8 2.2-3z"/></symbol>
+  <symbol id="i-eyedropper" viewBox="0 0 24 24"><path d="M18.8 4.1l1.1 1.1a2.2 2.2 0 010 3.1l-7.8 7.8-4.2 1.1 1.1-4.2 7.8-7.8a2.2 2.2 0 012 0z"/><path d="M13.2 6.9l3.9 3.9"/><path d="M5.2 20l2.7-2.7"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 5L4 10l5 5"/><path d="M4 10h9a6 6 0 110 12h-3"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 5l5 5-5 5"/><path d="M20 10h-9a6 6 0 100 12h3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 17v2a1 1 0 001 1h14a1 1 0 001-1v-2"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 101.9-5.2"/><path d="M4 4v4.3h4.3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M3.8 12h16.4"/><path d="M12 3.8c2.6 2.2 4 5 4 8.2s-1.4 6-4 8.2c-2.6-2.2-4-5-4-8.2s1.4-6 4-8.2z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7.2 18.2a4.2 4.2 0 01-.7-8.3 5.7 5.7 0 0110.9 1.4 3.6 3.6 0 011.3 6.9z"/><path d="M8.5 13.5l2.4 2.4 4.5-4.7"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="15" rx="2.2"/><circle cx="9" cy="9.5" r="1.4"/><path d="M4.8 17.5l4.4-4.8 3.4 3.8 2.7-2.9 3.8 3.9"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.8 7.5a1.7 1.7 0 011.7-1.7h4l2 2.2h6.9a1.7 1.7 0 011.7 1.7v7.9a1.7 1.7 0 01-1.7 1.7H5.5a1.7 1.7 0 01-1.7-1.7z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.2"/><path d="M8 10V7.5a4 4 0 018 0V10"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3.5l1.7 4.8 4.8 1.7-4.8 1.7L11 16.5l-1.7-4.8L4.5 10l4.8-1.7z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h8"/><path d="M18 7h2"/><circle cx="15" cy="7" r="2.2"/><path d="M4 12h2"/><path d="M12 12h8"/><circle cx="9" cy="12" r="2.2"/><path d="M4 17h8"/><path d="M18 17h2"/><circle cx="15" cy="17" r="2.2"/></symbol>
+  <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 4.2l8.7 15.3H3.3z"/><path d="M12 9.5v4.8"/><circle cx="12" cy="17.1" r=".8" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.4l4.4 4.4L19 7"/></symbol>
+  <symbol id="i-mirror" viewBox="0 0 24 24"><path d="M12 3.5v17"/><path d="M9.2 6.5L4 17.8h5.2z"/><path d="M14.8 6.5L20 17.8h-5.2z"/></symbol>
+  <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.2a2.5 2.5 0 114.1 1.9c-.8.7-1.7 1.1-1.7 2.1"/><circle cx="12" cy="16.9" r=".8" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-ghost" viewBox="0 0 24 24"><path d="M5.5 19V9.5a6.5 6.5 0 0113 0V19l-2.2-1.6L14.1 19l-2.1-1.6L9.9 19l-2.2-1.6z"/><circle cx="9.5" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="10" r="1" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2dd4bf"/>
+              <stop offset="1" stop-color="#0f766e"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#brandGrad)"/>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="rgba(255,255,255,.22)"/>
+          <rect x="7" y="7" width="26" height="26" rx="3" fill="#0b171a" opacity=".28"/>
+          <g fill="#0c2526">
+            <rect x="8" y="7" width="24" height="8"/>
+            <rect x="8" y="15" width="5" height="9"/>
+            <rect x="27" y="15" width="5" height="9"/>
+          </g>
+          <g fill="#f2c9a2">
+            <rect x="13" y="13" width="14" height="16"/>
+            <rect x="11" y="18" width="3" height="8"/>
+            <rect x="26" y="18" width="3" height="8"/>
+          </g>
+          <g fill="#0c2526">
+            <rect x="16" y="19" width="3" height="3"/>
+            <rect x="22" y="19" width="3" height="3"/>
+          </g>
+          <rect x="18.5" y="24" width="4" height="2" fill="#b86a56"/>
+          <rect x="8" y="8" width="24" height="2" fill="#7ff5e5" opacity=".55"/>
+          <rect x="8" y="30" width="24" height="2" fill="#083b3a" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1 class="brand-title">皮肤工坊</h1>
+        <div class="brand-sub">MINECRAFT SKIN STUDIO</div>
+      </div>
+    </div>
+
+    <div class="skin-current" id="skinCurrent" title="当前正在编辑的皮肤">
+      <div class="avatar-wrap">
+        <canvas id="avatarCanvas" width="64" height="64" aria-hidden="true"></canvas>
+      </div>
+      <div class="skin-current-text">
+        <span class="skin-current-label">正在编辑</span>
+        <span class="skin-current-name" id="skinName">苔原旅人</span>
+      </div>
+      <span class="skin-badge" id="skinBadge">示例</span>
+    </div>
+
+    <div class="top-actions">
+      <div class="icon-group">
+        <button class="icon-btn" id="undoBtn" type="button" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled><svg class="icon"><use href="#i-undo"/></svg></button>
+        <button class="icon-btn" id="redoBtn" type="button" title="重做 (Ctrl+Shift+Z / Ctrl+Y)" aria-label="重做" disabled><svg class="icon"><use href="#i-redo"/></svg></button>
+      </div>
+      <button class="btn" id="loadBtn" type="button"><svg class="icon"><use href="#i-upload"/></svg><span>加载皮肤</span></button>
+      <button class="btn btn-primary" id="exportBtn" type="button"><svg class="icon"><use href="#i-download"/></svg><span>导出 PNG</span></button>
+      <button class="icon-btn help-btn" id="helpBtn" type="button" title="帮助与快捷键" aria-label="帮助与快捷键"><svg class="icon"><use href="#i-help"/></svg></button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="panel panel-2d" aria-labelledby="title2d">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="eyebrow">TEXTURE</span>
+          <div class="panel-title-row">
+            <h2 id="title2d">2D 展开图</h2>
+            <span class="tag" id="textureTag">64 × 64</span>
+          </div>
+        </div>
+        <div class="head-tools">
+          <label class="switch" title="显示或隐藏身体部位分区与细边框">
+            <input type="checkbox" id="guideToggle" checked>
+            <span class="switch-track"><span class="switch-thumb"></span></span>
+            <span class="switch-text">分区提示</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="tool-group" role="group" aria-label="绘图工具">
+            <button class="tool-btn active" type="button" data-tool="brush" title="铅笔 (B)" aria-label="铅笔"><svg class="icon"><use href="#i-brush"/></svg></button>
+            <button class="tool-btn" type="button" data-tool="eraser" title="橡皮 (E)" aria-label="橡皮"><svg class="icon"><use href="#i-eraser"/></svg></button>
+            <button class="tool-btn" type="button" data-tool="bucket" title="油漆桶 (G)：填充当前面内同色连通区" aria-label="油漆桶"><svg class="icon"><use href="#i-bucket"/></svg></button>
+            <button class="tool-btn" type="button" data-tool="eyedropper" title="取色器 (I)" aria-label="取色器"><svg class="icon"><use href="#i-eyedropper"/></svg></button>
+          </div>
+          <span class="divider"></span>
+          <div class="tool-group size-group" role="group" aria-label="笔刷大小">
+            <span class="mini-label">笔刷</span>
+            <button class="size-btn active" type="button" data-size="1" title="1 像素笔刷">1</button>
+            <button class="size-btn" type="button" data-size="2" title="2 像素笔刷">2</button>
+            <button class="size-btn" type="button" data-size="4" title="4 像素笔刷">4</button>
+          </div>
+          <span class="divider"></span>
+          <label class="select-wrap" title="镜像绘制：当前面 / 身体左右">
+            <span class="mini-label">镜像</span>
+            <select id="mirrorMode" aria-label="镜像绘制">
+              <option value="off">关闭</option>
+              <option value="face">当前面</option>
+              <option value="body">身体左右</option>
+            </select>
+          </label>
+          <span class="divider"></span>
+          <div class="zoom-group">
+            <span class="mini-label">缩放</span>
+            <button class="mini-btn" id="zoomOutBtn" type="button" title="缩小 2D 视图" aria-label="缩小">−</button>
+            <span class="zoom-label" id="zoomLabel">100%</span>
+            <button class="mini-btn" id="zoomInBtn" type="button" title="放大 2D 视图" aria-label="放大">+</button>
+            <button class="mini-btn text-btn" id="zoomFitBtn" type="button" title="适应画布">适应</button>
+          </div>
+        </div>
+
+        <div class="toolbar-row color-row">
+          <div class="color-picker-wrap">
+            <button type="button" class="color-well" id="colorWell" title="打开精细调色盘（RGB / HSV）" aria-label="打开精细调色盘" aria-haspopup="dialog">
+              <span class="color-well-checker"></span>
+              <span class="color-well-fill" id="colorWellFill"></span>
+            </button>
+            <input type="text" class="hex-input" id="hexInput" value="#E8B88F" maxlength="7" spellcheck="false" autocomplete="off" aria-label="十六进制颜色">
+          </div>
+          <div class="alpha-wrap" id="alphaWrap" title="叠加层颜色的不透明度">
+            <span class="mini-label">不透明度</span>
+            <input type="range" id="alphaSlider" min="0" max="100" step="1" value="100" aria-label="不透明度">
+            <span class="alpha-value" id="alphaValue">100%</span>
+          </div>
+          <div class="palette-wrap">
+            <div class="palette" id="palette" aria-label="调色板与最近颜色"></div>
+            <button class="mini-btn text-btn fine-color-btn" id="colorDialogBtn" type="button" title="打开精细调色盘（RGB / HSV）" aria-haspopup="dialog"><svg class="icon"><use href="#i-sliders"/></svg><span>精细调色</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="texture-stage" id="textureStage">
+        <canvas id="textureCanvas" aria-label="2D 皮肤展开图"></canvas>
+        <div class="stage-chip stage-chip-left"><span class="chip-dot"></span>像素级编辑</div>
+        <div class="stage-chip stage-chip-right" id="layerChip2d">基础层</div>
+      </div>
+
+      <div class="panel-foot">
+        <div class="legend" id="legend" aria-label="身体部位图例"></div>
+        <div class="status-line">
+          <span class="swatch" id="hoverSwatch2d" hidden></span>
+          <span id="hoverInfo2d">悬停查看部位与坐标</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel panel-3d" aria-labelledby="title3d">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="eyebrow">PREVIEW</span>
+          <div class="panel-title-row">
+            <h2 id="title3d">3D 预览</h2>
+            <span class="tag" id="modelTag">经典模型</span>
+            <span class="live"><span class="live-dot"></span>LIVE</span>
+          </div>
+        </div>
+        <div class="head-tools">
+          <button class="icon-btn" id="resetViewBtn" type="button" title="重置视角（也可双击空白处）" aria-label="重置视角"><svg class="icon"><use href="#i-reset"/></svg></button>
+        </div>
+      </div>
+
+      <div class="view3d-controls">
+        <div class="control-block">
+          <span class="mini-label">模型</span>
+          <div class="segmented" id="modelSwitch" role="group" aria-label="模型类型">
+            <button type="button" data-model="classic" class="active">经典 <small>4px</small></button>
+            <button type="button" data-model="slim">纤细 <small>3px</small></button>
+          </div>
+        </div>
+        <div class="control-block">
+          <span class="mini-label">编辑层</span>
+          <div class="segmented layer-seg" id="layerSwitch" role="group" aria-label="编辑层（Tab 切换）">
+            <button type="button" data-layer="base" class="active" title="编辑基础层（Tab 切换）">基础层</button>
+            <button type="button" data-layer="overlay" title="编辑叠加层（Tab 切换）">叠加层</button>
+          </div>
+        </div>
+        <label class="switch overlay-switch" id="overlaySwitchWrap" title="编辑基础层时隐藏叠加层，编辑叠加层时启用幽灵高亮">
+          <input type="checkbox" id="overlayToggle">
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+          <span class="switch-text" id="overlayToggleText">显示叠加层</span>
+        </label>
+        <button class="btn btn-small arm-btn" id="armLayoutBtn" type="button" aria-haspopup="dialog" aria-expanded="false">
+          <svg class="icon"><use href="#i-mirror"/></svg><span>手臂布局</span><span class="mismatch-dot" id="armMismatchDot" hidden></span>
+        </button>
+      </div>
+
+      <div class="view3d-stage" id="view3dStage">
+        <canvas id="view3dCanvas" aria-label="3D 皮肤预览"></canvas>
+        <div class="stage-chip stage-chip-left"><span class="chip-dot accent"></span><span id="viewChip">经典 · 基础层</span></div>
+        <div class="stage-chip stage-chip-right">WebGL</div>
+        <div class="view3d-hint" id="view3dHint">左键绘制 · 右键拖动旋转 · 滚轮缩放</div>
+        <div class="webgl-fallback" id="webglFallback" hidden>
+          <svg class="icon"><use href="#i-warning"/></svg>
+          <span>当前浏览器无法启用 WebGL，3D 预览暂不可用；2D 编辑仍可正常使用。</span>
+        </div>
+      </div>
+
+      <div class="panel-foot">
+        <div class="status-line">
+          <span class="swatch" id="hoverSwatch3d" hidden></span>
+          <span id="hoverInfo3d">在模型上移动查看对应像素</span>
+        </div>
+        <div class="save-state" id="saveState"><span class="save-dot"></span><span id="saveStateText">草稿自动保存</span></div>
+      </div>
+
+      <div class="popover" id="armPopover" hidden role="dialog" aria-label="手臂贴图布局">
+        <div class="popover-head">
+          <div>
+            <div class="popover-eyebrow">ARM UV</div>
+            <h3>手臂贴图布局</h3>
+          </div>
+          <button class="icon-btn icon-btn-sm" id="armPopoverClose" type="button" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+        <p class="popover-desc">切换模型只改变 UV 读取框，不会自动修改图片。若手臂错位，可将手臂贴图按面重映射到目标布局。</p>
+        <div class="arm-status" id="armStatus"></div>
+        <div class="arm-actions">
+          <button class="btn btn-small" type="button" data-arm-target="classic">转为经典布局</button>
+          <button class="btn btn-small" type="button" data-arm-target="slim">转为纤细布局</button>
+        </div>
+        <button class="arm-mark-btn" id="armMarkBtn" type="button" hidden>贴图本来就是当前模型布局？仅标记，不转换</button>
+        <label class="switch popover-check">
+          <input type="checkbox" id="autoConvertToggle">
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+          <span class="switch-text">切换模型时自动转换手臂贴图</span>
+        </label>
+        <p class="popover-note">按面重映射：正面 / 背面 / 顶 / 底宽度 4↔3 采用最近邻，内外侧面与深度保持不变；不增删整列，可撤销。单纯切换模型不进入撤销历史；只有自动转换会连同模型一起记录。</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog class="modal" id="loadDialog" aria-labelledby="loadTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">IMPORT SKIN</div>
+        <h2 id="loadTitle">加载皮肤</h2>
+      </div>
+      <button class="icon-btn" id="loadClose" type="button" aria-label="关闭加载窗口"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="source-tabs" role="tablist" aria-label="皮肤来源">
+      <button class="source-tab active" type="button" role="tab" aria-selected="true" data-source="official"><svg class="icon"><use href="#i-globe"/></svg><span>官网</span></button>
+      <button class="source-tab" type="button" role="tab" aria-selected="false" data-source="littleskin"><svg class="icon"><use href="#i-cloud"/></svg><span>LittleSkin</span></button>
+      <button class="source-tab" type="button" role="tab" aria-selected="false" data-source="local"><svg class="icon"><use href="#i-image"/></svg><span>本地文件</span></button>
+    </div>
+    <div class="modal-body">
+      <div class="source-panel active" data-panel="official">
+        <label class="field-label" for="officialInput">正版玩家名或 UUID</label>
+        <div class="input-row">
+          <div class="input-wrap">
+            <svg class="icon"><use href="#i-globe"/></svg>
+            <input id="officialInput" type="text" placeholder="例如 Notch 或 069a79f4-44e9-4726-a5be-fca90e38aaf5" autocomplete="off" spellcheck="false">
+          </div>
+          <button class="btn btn-primary" id="officialSubmit" type="button">加载</button>
+        </div>
+        <div class="inline-note" id="officialNote"></div>
+        <div class="load-error" id="officialError" hidden></div>
+      </div>
+
+      <div class="source-panel" data-panel="littleskin">
+        <label class="field-label" for="littleInput">LittleSkin 游戏角色名或 UUID</label>
+        <div class="input-row">
+          <div class="input-wrap">
+            <svg class="icon"><use href="#i-cloud"/></svg>
+            <input id="littleInput" type="text" placeholder="例如 notch 或角色 UUID（不是皮肤站账号名）" autocomplete="off" spellcheck="false">
+          </div>
+          <button class="btn btn-primary" id="littleSubmit" type="button">加载</button>
+        </div>
+        <div class="inline-note" id="littleNote"></div>
+        <div class="load-error" id="littleError" hidden></div>
+      </div>
+
+      <div class="source-panel" data-panel="local">
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="选择或拖入 PNG 文件">
+          <div class="dropzone-icon"><svg class="icon"><use href="#i-upload"/></svg></div>
+          <strong>拖入 PNG，或点击选择文件</strong>
+          <span>支持 64×64 与 64×32 皮肤 · 仅在本地浏览器处理</span>
+        </div>
+        <input type="file" id="fileInput" accept="image/png,.png" hidden>
+        <div class="local-actions">
+          <button class="btn btn-small" id="blankBtn" type="button">新建空白皮肤</button>
+          <button class="btn btn-small" id="demoBtn" type="button"><svg class="icon"><use href="#i-sparkles"/></svg>载入示例皮肤</button>
+        </div>
+        <div class="load-error" id="localError" hidden></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <span class="foot-lock"><svg class="icon"><use href="#i-lock"/></svg>本地处理 · 不上传账号</span>
+      <span class="foot-note">在线来源仅获取公开皮肤纹理</span>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal modal-sm" id="draftDialog" aria-labelledby="draftTitle">
+  <div class="modal-card">
+    <div class="draft-body">
+      <div class="draft-icon"><svg class="icon"><use href="#i-sparkles"/></svg></div>
+      <div class="eyebrow">LOCAL DRAFT</div>
+      <h2 id="draftTitle">发现上次的草稿</h2>
+      <p id="draftSummary">上次编辑尚未导出。</p>
+      <div class="draft-actions">
+        <button class="btn btn-primary" id="draftRestore" type="button">恢复草稿</button>
+        <button class="btn" id="draftDiscard" type="button">丢弃并载入示例</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal modal-wide" id="helpDialog" aria-labelledby="helpTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">GUIDE</div>
+        <h2 id="helpTitle">使用说明与快捷键</h2>
+      </div>
+      <button class="icon-btn" id="helpClose" type="button" aria-label="关闭帮助"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="modal-body help-body">
+      <div class="help-grid">
+        <section>
+          <h3><svg class="icon"><use href="#i-upload"/></svg>加载皮肤</h3>
+          <p>支持官网（正版玩家名 / UUID）、LittleSkin（游戏角色名 / UUID）和本地 PNG（64×64、64×32）。通过 <code>启动皮肤工坊.bat</code> 打开时，官网与 LittleSkin 均由本机启动器代理直连；直接双击 HTML 时，官网会回退到第三方镜像 PlayerDB，LittleSkin 在线加载不可用。</p>
+          <p>64×32 旧皮肤会自动把右臂、右腿镜像补齐到左肢并升级为 64×64；导出统一为 64×64。128×128 高清皮肤不在支持范围内。</p>
+        </section>
+        <section>
+          <h3><svg class="icon"><use href="#i-brush"/></svg>2D 绘制</h3>
+          <p><b>左键</b>按下即绘制，拖动连续上色；<b>右键</b>拖动平移；<b>Ctrl + 滚轮</b>缩放；工具栏的 +/−/适应也可缩放。</p>
+          <p>点击基础层或叠加层区域会自动切换编辑层（取色器除外，它只取色、不切层）；笔刷与油漆桶都被限制在指针所在的面内。2D 底层显示部位色块与叠加层斜纹，上层只叠细边框；悬停可在底部状态栏查看部位、面、层与坐标。</p>
+        </section>
+        <section>
+          <h3><svg class="icon"><use href="#i-ghost"/></svg>3D 绘制与叠加层</h3>
+          <p><b>左键</b>按下立即绘制，拖拽连续上色；<b>右键</b>拖动旋转；<b>滚轮</b>缩放；双击空白处或点右上角按钮重置视角（双击模型不会重置，避免误触）。</p>
+          <p>基础层模式默认隐藏叠加层，勾选“显示叠加层”可查看。叠加层模式下，外层（含透明像素）以淡色幽灵壳显示；悬停面整面亮度以 0.5Hz 平滑呼吸，不描边；3D 只拾取当前编辑层。</p>
+          <p>叠加层支持透明与半透明；基础层在游戏中会被强制不透明，建议保持基础层完整。橡皮在两层都会擦为透明。</p>
+        </section>
+        <section>
+          <h3><svg class="icon"><use href="#i-mirror"/></svg>模型与手臂布局</h3>
+          <p>经典与纤细共用 64×64 图片，但手臂 UV 读取框不同：纤细模型的手臂宽 3px，右臂背面只读取到 x=53，x=54–55 不会被使用。切换模型只改变 UV 与 2D 分区，不改图片。</p>
+          <p>若手臂像素与当前模型布局不一致，可点“手臂布局”按面重映射：正面 / 背面 / 顶 / 底宽度 4↔3 最近邻重采样，内外侧面与深度不变。可撤销；也可开启“切换模型时自动转换”。本地或没有模型元数据的皮肤会按手臂死区（右臂 x54–55、左臂 x46–47 是否透明）推断经典/纤细；推断不对时，用弹窗里的“仅标记，不转换”修正，不要先点转换。</p>
+          <p>单纯切换模型只是切换 UV 读取框，不进入撤销历史，因此撤销旧笔画不会把模型倒回去；开启自动转换时，模型切换与转换会作为一个可撤销的整体记录，Undo 同时还原模型、布局与像素。</p>
+        </section>
+        <section>
+          <h3><svg class="icon"><use href="#i-bucket"/></svg>镜像、填充与透明度</h3>
+          <p><b>镜像</b>：关闭 / 当前面（在当前面内水平翻转）/ 身体左右（按 3D 模型把左右两侧对称落笔）。镜像作用于铅笔、橡皮与油漆桶。</p>
+          <p><b>油漆桶</b>：填充指针所在面内的同色连通区；开启镜像时会同时填充镜像像素。取色器从点击的像素取色（3D 只取当前编辑层）；透明像素不会改变当前颜色。</p>
+          <p>不透明度滑杆仅对叠加层生效；基础层始终按 100% 不透明绘制。取色器可拾取叠加层的半透明颜色。</p>
+          <p><b>精细调色盘</b>：点击颜色块或工具栏“精细调色”，打开带 RGB / HSV 双模型的调色对话框。左侧色相×饱和度 + 明度滑杆，右侧十六进制与数值输入；下方有 48 个基本色和 24 个自定义色（<code>+</code> 添加当前色、悬停色块点 <code>×</code> 移除，自动保存在本机）。“确定”生效，“取消”/Esc 不改当前颜色。</p>
+        </section>
+        <section>
+          <h3><svg class="icon"><use href="#i-download"/></svg>草稿与导出</h3>
+          <p>编辑内容会自动保存到当前浏览器（localStorage），刷新或重开后可以恢复。草稿不跨浏览器、不跨设备；清理浏览器站点数据会丢失草稿。</p>
+          <p>“导出 PNG”下载当前的 64×64 皮肤，包含未被使用的 UV 像素；不会上传到任何账号。上传回 LittleSkin 或官网请在导出后手动操作。</p>
+        </section>
+        <section class="help-shortcuts">
+          <h3><svg class="icon"><use href="#i-help"/></svg>快捷键</h3>
+          <div class="shortcut-grid">
+            <span><kbd>B</kbd> 铅笔</span>
+            <span><kbd>E</kbd> 橡皮</span>
+            <span><kbd>G</kbd> 油漆桶</span>
+            <span><kbd>I</kbd> 取色器</span>
+            <span><kbd>[</kbd> / <kbd>]</kbd> 笔刷大小</span>
+            <span><kbd>M</kbd> 镜像开 / 关</span>
+            <span><kbd>Tab</kbd> 切换基础层 / 叠加层</span>
+            <span><kbd>Ctrl</kbd> + <kbd>Z</kbd> 撤销</span>
+            <span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> 重做</span>
+            <span><kbd>Ctrl</kbd> + <kbd>Y</kbd> 重做</span>
+            <span><kbd>Esc</kbd> 关闭弹窗 / 菜单</span>
+          </div>
+          <p class="shortcut-note">焦点在画布或按钮上时，<kbd>Tab</kbd> 切换编辑层；在输入框、下拉框、弹窗与“手臂布局”菜单内保留默认焦点导航。<kbd>Shift</kbd> + <kbd>Tab</kbd> 始终用于反向移动焦点。</p>
+        </section>
+      </div>
+      <div class="help-credit">单文件原生实现 · 3D 使用原生 WebGL · 不依赖外部库或 CDN · 操作以桌面鼠标为主，更多说明见同目录《使用说明.md》</div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal modal-color" id="colorDialog" aria-labelledby="colorDialogTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">COLOR LAB</div>
+        <h2 id="colorDialogTitle">编辑颜色</h2>
+      </div>
+      <button class="icon-btn" id="colorDialogClose" type="button" aria-label="关闭颜色编辑器"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="modal-body color-modal-body">
+      <div class="color-lab">
+        <div class="color-lab-main">
+          <div class="cp-field" id="cpField" tabindex="0" role="application" title="横向调整色调，纵向调整饱和度" aria-label="色相与饱和度选择区：左右方向键调整色调，上下方向键调整饱和度">
+            <span class="cp-field-ring" id="cpFieldRing" aria-hidden="true"></span>
+          </div>
+          <div class="cp-preview-wrap" id="cpPreviewWrap" title="当前颜色预览">
+            <span class="cp-preview" id="cpPreview" aria-hidden="true"></span>
+          </div>
+          <div class="cp-value" id="cpValue" tabindex="0" role="slider" title="拖动调整明度（值）" aria-label="明度（值）" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-valuetext="值 100%">
+            <span class="cp-value-track" id="cpValueTrack" aria-hidden="true"></span>
+            <span class="cp-value-thumb" id="cpValueThumb" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="color-lab-side">
+          <input type="text" class="cp-hex" id="cpHex" value="#E8B88F" maxlength="7" spellcheck="false" autocomplete="off" aria-label="十六进制颜色">
+          <div class="cp-select">
+            <select id="cpMode" aria-label="颜色模型">
+              <option value="hsv">HSV</option>
+              <option value="rgb">RGB</option>
+            </select>
+          </div>
+          <div class="cp-nums">
+            <label class="cp-num-row">
+              <input class="cp-num" id="cpNum1" type="number" inputmode="numeric" min="0" max="360" step="1" value="0">
+              <span class="cp-num-label" id="cpNumLabel1">色调</span>
+            </label>
+            <label class="cp-num-row">
+              <input class="cp-num" id="cpNum2" type="number" inputmode="numeric" min="0" max="100" step="1" value="0">
+              <span class="cp-num-label" id="cpNumLabel2">饱和度</span>
+            </label>
+            <label class="cp-num-row">
+              <input class="cp-num" id="cpNum3" type="number" inputmode="numeric" min="0" max="100" step="1" value="0">
+              <span class="cp-num-label" id="cpNumLabel3">值</span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="color-lab-palettes">
+        <section class="cp-palette-block" aria-labelledby="cpBasicTitle">
+          <div class="cp-palette-head">
+            <h3 id="cpBasicTitle">基本颜色</h3>
+            <span class="cp-palette-note">点击预览</span>
+          </div>
+          <div class="cp-basic-grid" id="cpBasic"></div>
+        </section>
+        <section class="cp-palette-block" aria-labelledby="cpCustomTitle">
+          <div class="cp-palette-head">
+            <h3 id="cpCustomTitle">自定义颜色</h3>
+            <button class="cp-add" id="cpAddCustom" type="button" title="将当前颜色加入自定义颜色" aria-label="添加当前颜色到自定义颜色">+</button>
+          </div>
+          <div class="cp-custom-grid" id="cpCustom"></div>
+        </section>
+      </div>
+    </div>
+    <div class="modal-foot cp-foot">
+      <div class="cp-foot-actions">
+        <button class="btn btn-primary" id="cpConfirm" type="button">确定</button>
+        <button class="btn" id="cpCancel" type="button">取消</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="drop-overlay" id="dropOverlay" hidden>
+  <div class="drop-overlay-card">
+    <div class="drop-overlay-icon"><svg class="icon"><use href="#i-upload"/></svg></div>
+    <strong>松开以加载 PNG 皮肤</strong>
+    <span>支持 64×64 与 64×32</span>
+  </div>
+</div>
+
+<div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+<script>/*__APP_JS__*/</script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+{
+  "harness": {
+    "name": "qa/webgl-check.mjs",
+    "version": "1.0.0"
+  },
+  "page": "file:///C:/path/to/workspace/qa/testpages/webgl.html",
+  "browsers": [
+    "chrome"
+  ],
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v24.21.0",
+    "cwd": "C:\\path\\to\\workspace"
+  },
+  "startedAt": "2026-12-21T14:01:06.750Z",
+  "durationMs": 1398,
+  "summary": {
+    "anyOk": false,
+    "anyLaunched": false,
+    "workingConfigs": [],
+    "testedConfigs": [
+      {
+        "id": "default-webgl-flags",
+        "label": "默认（SwiftShader 三件套：--use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist）",
+        "webglFlags": true,
+        "extraArgs": []
+      },
+      {
+        "id": "no-webgl-flags",
+        "label": "不加任何 WebGL flag（对照）",
+        "webglFlags": false,
+        "extraArgs": []
+      },
+      {
+        "id": "swiftshader-only",
+        "label": "仅 --use-angle=swiftshader --enable-unsafe-swiftshader",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader"
+        ]
+      },
+      {
+        "id": "angle-swiftshader-ignore-blocklist",
+        "label": "--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-gl=angle",
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--ignore-gpu-blocklist"
+        ]
+      },
+      {
+        "id": "swiftshader-plus-disable-gpu",
+        "label": "默认三件套 + --disable-gpu",
+        "webglFlags": true,
+        "extraArgs": [
+          "--disable-gpu"
+        ]
+      },
+      {
+        "id": "enable-unsafe-only",
+        "label": "仅 --enable-unsafe-swiftshader（对照）",
+        "webglFlags": false,
+        "extraArgs": [
+          "--enable-unsafe-swiftshader"
+        ]
+      },
+      {
+        "id": "swiftshader-no-gpu-sandbox",
+        "label": "--use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-sandbox",
+        "webglFlags": false,
+        "extraArgs": [
+          "--use-angle=swiftshader",
+          "--enable-unsafe-swiftshader",
+          "--disable-gpu-sandbox"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "browser": "chrome",
+      "config": "default-webgl-flags",
+      "label": "默认（SwiftShader 三件套：--use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist）",
+      "webglFlags": true,
+      "extraArgs": [],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-default-webgl-flags\\browser.log（末尾）---\n[1221/220106.768:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[127316:89652:1221/220106.873:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220106.874:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 197
+    },
+    {
+      "browser": "chrome",
+      "config": "no-webgl-flags",
+      "label": "不加任何 WebGL flag（对照）",
+      "webglFlags": false,
+      "extraArgs": [],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-no-webgl-flags\\browser.log（末尾）---\n[1221/220106.964:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[118148:124204:1221/220107.080:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220107.080:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 202
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-only",
+      "label": "仅 --use-angle=swiftshader --enable-unsafe-swiftshader",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader"
+      ],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-only\\browser.log（末尾）---\n[1221/220107.166:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[100512:123404:1221/220107.279:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220107.279:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 201
+    },
+    {
+      "browser": "chrome",
+      "config": "angle-swiftshader-ignore-blocklist",
+      "label": "--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--ignore-gpu-blocklist"
+      ],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-angle-swiftshader-ignore-blocklist\\browser.log（末尾）---\n[1221/220107.369:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[121140:122736:1221/220107.475:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220107.475:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 197
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-plus-disable-gpu",
+      "label": "默认三件套 + --disable-gpu",
+      "webglFlags": true,
+      "extraArgs": [
+        "--disable-gpu"
+      ],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-plus-disable-gpu\\browser.log（末尾）---\n[1221/220107.564:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[99132:121268:1221/220107.682:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220107.683:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 204
+    },
+    {
+      "browser": "chrome",
+      "config": "enable-unsafe-only",
+      "label": "仅 --enable-unsafe-swiftshader（对照）",
+      "webglFlags": false,
+      "extraArgs": [
+        "--enable-unsafe-swiftshader"
+      ],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-enable-unsafe-only\\browser.log（末尾）---\n[1221/220107.768:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[117412:129888:1221/220107.884:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220107.884:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 196
+    },
+    {
+      "browser": "chrome",
+      "config": "swiftshader-no-gpu-sandbox",
+      "label": "--use-angle=swiftshader --enable-unsafe-swiftshader --disable-gpu-sandbox",
+      "webglFlags": false,
+      "extraArgs": [
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--disable-gpu-sandbox"
+      ],
+      "ok": false,
+      "launched": false,
+      "result": null,
+      "screenshot": null,
+      "console": [],
+      "pageErrors": [],
+      "logs": [],
+      "cleanup": null,
+      "error": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\out\\webgl\\profile-chrome-swiftshader-no-gpu-sandbox\\browser.log（末尾）---\n[1221/220107.964:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[100916:95916:1221/220108.069:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/220108.069:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+      "durationMs": 201
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "A_start": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#FF0033",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": {
+        "part": "body",
+        "layer": "base",
+        "face": "front",
+        "tx": 22,
+        "ty": 22,
+        "source": "3d"
+      },
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "躯干 · 正面 · 基础层 · (22, 22)",
+      "modal": null
+    },
+    "px": [
+      255,
+      0,
+      51,
+      255
+    ]
+  },
+  "A_afterSwitch": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#FF0033",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "px": [
+      255,
+      0,
+      51,
+      255
+    ],
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    }
+  },
+  "A_afterUndo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#FF0033",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 1,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "px": [
+      47,
+      106,
+      96,
+      255
+    ],
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    }
+  },
+  "A_afterRedo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#FF0033",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "px": [
+      255,
+      0,
+      51,
+      255
+    ],
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    }
+  },
+  "B_start": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": {
+        "part": "body",
+        "layer": "base",
+        "face": "front",
+        "tx": 21,
+        "ty": 25,
+        "source": "3d"
+      },
+      "undo": 2,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "躯干 · 正面 · 基础层 · (21, 25)",
+      "modal": null
+    },
+    "undo": 2
+  },
+  "B_autoSlim": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 3,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "B_undo": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 2,
+      "redo": 1,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "classic",
+      "armLayout": "classic",
+      "mismatch": false
+    }
+  },
+  "B_redo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 3,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "C_loaded": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    }
+  },
+  "C_mismatch": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "markVisible": true
+  },
+  "C_converted": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "C_undo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 1,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    }
+  },
+  "C_redo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:27",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "D_before": {
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    },
+    "markVisible": true
+  },
+  "D_after": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    },
+    "pixelDiff": 0,
+    "markVisible": false
+  },
+  "D_undo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 1,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "classic",
+      "mismatch": true
+    }
+  },
+  "D_redo": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "E_slimLocal": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "slim-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "slim-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toast": [
+      "已切换为纤细模型；手臂贴图仍为经典布局，可在“手臂布局”中转换。",
+      "已将现有手臂贴图标记为纤细布局（未改动贴图，可撤销）。",
+      "已载入本地皮肤：slim-markers（按手臂死区识别为纤细模型）"
+    ],
+    "p_46_57": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_54_25": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "E_classicLocal": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toast": [
+      "已切换为纤细模型；手臂贴图仍为经典布局，可在“手臂布局”中转换。",
+      "已将现有手臂贴图标记为纤细布局（未改动贴图，可撤销）。",
+      "已载入本地皮肤：slim-markers（按手臂死区识别为纤细模型）",
+      "已载入本地皮肤：classic-markers"
+    ]
+  },
+  "E_legacyLocal": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "legacy-64x32"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "legacy-64x32",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toast": [
+      "已将现有手臂贴图标记为纤细布局（未改动贴图，可撤销）。",
+      "已载入本地皮肤：slim-markers（按手臂死区识别为纤细模型）",
+      "已载入本地皮肤：classic-markers",
+      "已载入本地皮肤：legacy-64x32（旧版 64×32 已补齐左肢并升级为 64×64）"
+    ]
+  },
+  "F_playerdbDream": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#00AA55",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "official",
+        "label": "官网",
+        "name": "Dream"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "saved",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:28",
+      "skinName": "Dream",
+      "skinBadge": "官网",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    },
+    "toast": [
+      "已载入本地皮肤：legacy-64x32（旧版 64×32 已补齐左肢并升级为 64×64）",
+      "已载入官网皮肤：Dream（自动识别为纤细模型）"
+    ]
+  },
+  "G_dropError": {
+    "activeTab": "local",
+    "localVisible": true,
+    "localError": "不是有效的 PNG 文件，请选择 64×64 或 64×32 的皮肤 PNG。",
+    "localErrorHidden": false,
+    "state": "demo"
+  },
+  "errors": []
+}

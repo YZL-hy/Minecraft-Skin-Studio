@@ -1,0 +1,57 @@
+{
+  "painted": [
+    0,
+    255,
+    255,
+    128
+  ],
+  "export": {
+    "name": "未命名皮肤-20261221-2233.png",
+    "bytes": 295,
+    "path": "qa/out/final/export-fidelity.png"
+  },
+  "state": {
+    "loaded": true,
+    "model": "classic",
+    "armLayout": "classic",
+    "armAutoConvert": false,
+    "layer": "overlay",
+    "tool": "brush",
+    "brushSize": 1,
+    "colorHex": "#00FFFF",
+    "opacity": 0.5,
+    "mirrorMode": "off",
+    "guide": true,
+    "showOverlay": false,
+    "overlayHighlight": true,
+    "zoom2d": 1,
+    "pan2d": {
+      "x": 0,
+      "y": 0
+    },
+    "view3d": {
+      "yaw": -0.48,
+      "pitch": 0.18,
+      "dist": 78
+    },
+    "source": {
+      "kind": "blank",
+      "label": "空白",
+      "name": "未命名皮肤"
+    },
+    "hover": null,
+    "undo": 1,
+    "redo": 0,
+    "dirty": false,
+    "apiMode": "browser",
+    "autoSaveEnabled": true,
+    "saveState": "saved",
+    "webglOK": true,
+    "saveText": "草稿已保存 12-21 22:33",
+    "skinName": "未命名皮肤",
+    "skinBadge": "空白",
+    "hoverInfo": "在模型上移动查看对应像素",
+    "modal": null
+  },
+  "errors": []
+}

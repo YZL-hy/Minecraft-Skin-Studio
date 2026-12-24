@@ -1,0 +1,47 @@
+{
+  "plainWheel": {
+    "zoom": 1,
+    "events": [
+      {
+        "win": true,
+        "ctrl": false,
+        "dy": -120
+      },
+      {
+        "ctrl": false,
+        "meta": false,
+        "dy": -120
+      }
+    ]
+  },
+  "modifierWheel": {
+    "zoom": 1.1972173631218102,
+    "events": [
+      {
+        "win": true,
+        "ctrl": true,
+        "dy": -120
+      },
+      {
+        "ctrl": true,
+        "meta": false,
+        "dy": -120
+      }
+    ]
+  },
+  "keyHoldWheel": {
+    "zoom": 1.1972173631218102,
+    "events": [
+      {
+        "win": true,
+        "ctrl": false,
+        "dy": -120
+      },
+      {
+        "ctrl": false,
+        "meta": false,
+        "dy": -120
+      }
+    ]
+  }
+}

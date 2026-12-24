@@ -1,0 +1,38 @@
+{
+  "ok": false,
+  "harness": {
+    "name": "qa/cdp.mjs",
+    "version": "1.0.0"
+  },
+  "url": "qa/testpages/interaction.html",
+  "finalUrl": null,
+  "title": "",
+  "browser": null,
+  "viewport": null,
+  "screenshot": null,
+  "waits": [],
+  "actions": [],
+  "evalBefore": [],
+  "evals": [],
+  "console": [],
+  "pageErrors": [],
+  "dialogs": [],
+  "logs": [],
+  "network": null,
+  "errorChecks": {
+    "pageErrorCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "failedRequestCount": 0,
+    "hasErrors": false
+  },
+  "failedByErrors": false,
+  "cleanup": null,
+  "error": {
+    "message": "启动无头浏览器失败：浏览器进程提前退出（exitCode=4294930433, signal=null）\n提示：检测到受限执行环境拒绝命名管道/进程句柄（DSH 沙箱等）。Chrome/Edge 无法在此类环境中启动；请在非受限终端运行本脚本，或使用 --attach 连接外部已启动的无头浏览器。详见 qa/README.md。\n--- 浏览器日志 C:\\path\\to\\workspace\\qa\\tmp\\profile-1797861200726-18fb38\\browser.log（末尾）---\n[1221/215320.744:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: 拒绝访问。 (0x5)\r\n[128380:124000:1221/215320.850:FATAL:mojo\\public\\cpp\\platform\\platform_channel.cc:112] Check failed: . : 拒绝访问。 (0x5)\r\n[1221/215320.850:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating",
+    "name": "Error",
+    "logPath": "C:\\path\\to\\workspace\\qa\\tmp\\profile-1797861200726-18fb38\\browser.log"
+  },
+  "durationMs": 147,
+  "exitCode": 1
+}

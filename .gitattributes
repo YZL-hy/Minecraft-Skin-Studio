@@ -1,0 +1,12 @@
+# Preserve the frozen release bytes of the generated single-file app and the
+# Windows launcher (both are CRLF on Windows; the app hash is release-relevant).
+MC皮肤工坊/MC皮肤工坊.html -text linguist-generated=true
+MC皮肤工坊/启动皮肤工坊.bat -text
+qa/out/** linguist-generated=true
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary

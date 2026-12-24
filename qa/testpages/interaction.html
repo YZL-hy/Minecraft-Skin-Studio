@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA Interaction Probe</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 1600px;
+      background: #0c1222;
+      color: #e6edf7;
+      font-family: "Cascadia Mono", Consolas, "Microsoft YaHei", monospace;
+    }
+    #stage { position: relative; width: 100%; min-height: 1600px; }
+    #status {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 12px; padding: 6px 12px; border-radius: 999px;
+      background: #3a2a10; color: #ffd166; border: 1px solid #6b4e16;
+    }
+    #status.ready { background: #103a2a; color: #6ee7b7; border-color: #1e5c44; }
+    #target {
+      position: absolute; left: 80px; top: 80px; width: 240px; height: 100px;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border: 1px solid #93c5fd; border-radius: 14px;
+      font-weight: 700; letter-spacing: 1px; color: #eff6ff;
+      cursor: pointer; user-select: none;
+      box-shadow: 0 8px 30px rgba(37, 99, 235, .35);
+    }
+    #target:active { transform: scale(.985); }
+    #text {
+      position: absolute; left: 80px; top: 240px; width: 320px; height: 42px;
+      padding: 0 12px; font: inherit; font-size: 14px;
+      background: #0f1a30; color: #e6edf7; border: 1px solid #334b73; border-radius: 10px;
+      outline: none;
+    }
+    #text:focus { border-color: #60a5fa; box-shadow: 0 0 0 3px rgba(96, 165, 250, .25); }
+    #file {
+      position: absolute; left: 80px; top: 300px; width: 420px; height: 38px;
+      font: inherit; font-size: 12px; color: #cbd5e1;
+    }
+    #delayed-slot { position: absolute; left: 80px; top: 390px; }
+    #delayed {
+      display: inline-block; padding: 8px 14px;
+      background: #14352a; color: #86efac; border: 1px solid #226b4f; border-radius: 8px;
+      font-size: 12px;
+    }
+    #log {
+      position: absolute; left: 80px; top: 470px; width: min(1000px, calc(100vw - 140px));
+      margin: 0; padding: 12px 14px; font-size: 11.5px; line-height: 1.5;
+      background: #0a101e; border: 1px solid #1e2b44; border-radius: 10px;
+      color: #9fb3d1; white-space: pre-wrap; max-height: 320px; overflow: hidden;
+      pointer-events: none;
+    }
+    .hint { position: absolute; left: 80px; top: 42px; font-size: 12px; color: #7c90ae; }
+    .spacer { position: absolute; left: 0; top: 1200px; height: 400px; width: 1px; }
+    .tag { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div class="hint">QA Interaction Probe · 事件 / 键盘 / 文件 / 延迟元素 / 错误 & 对话框触发页</div>
+    <div id="status">booting…</div>
+    <div id="target" tabindex="0">QA TARGET · click me</div>
+    <input id="text" type="text" autocomplete="off" spellcheck="false" placeholder="click here and type…">
+    <input id="file" type="file" accept="image/png">
+    <div id="delayed-slot"></div>
+    <pre id="log">events will appear here…</pre>
+    <div class="spacer"></div>
+  </div>
+  <script src="interaction.js"></script>
+</body>
+</html>

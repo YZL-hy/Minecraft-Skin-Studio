@@ -1,0 +1,469 @@
+{
+  "markerLoad": {
+    "loaded": true,
+    "model": "classic",
+    "armLayout": "classic",
+    "armAutoConvert": false,
+    "layer": "base",
+    "tool": "brush",
+    "brushSize": 1,
+    "colorHex": "#E8B88F",
+    "opacity": 1,
+    "mirrorMode": "off",
+    "guide": true,
+    "showOverlay": false,
+    "overlayHighlight": true,
+    "zoom2d": 1,
+    "pan2d": {
+      "x": 0,
+      "y": 0
+    },
+    "view3d": {
+      "yaw": -0.48,
+      "pitch": 0.18,
+      "dist": 78
+    },
+    "source": {
+      "kind": "local",
+      "label": "本地",
+      "name": "classic-overlay-markers"
+    },
+    "hover": null,
+    "undo": 0,
+    "redo": 0,
+    "dirty": false,
+    "apiMode": "browser",
+    "autoSaveEnabled": true,
+    "saveState": "idle",
+    "webglOK": true,
+    "saveText": "草稿已保存 12-21 22:09",
+    "skinName": "classic-overlay-markers",
+    "skinBadge": "本地",
+    "hoverInfo": "在模型上移动查看对应像素",
+    "modal": null
+  },
+  "overlayMarkersPick": null,
+  "slimMarkers": {
+    "loaded": true,
+    "model": "slim",
+    "armLayout": "classic",
+    "armAutoConvert": false,
+    "layer": "overlay",
+    "tool": "brush",
+    "brushSize": 1,
+    "colorHex": "#E8B88F",
+    "opacity": 1,
+    "mirrorMode": "off",
+    "guide": true,
+    "showOverlay": false,
+    "overlayHighlight": true,
+    "zoom2d": 1,
+    "pan2d": {
+      "x": 0,
+      "y": 0
+    },
+    "view3d": {
+      "yaw": 0,
+      "pitch": 0,
+      "dist": 78
+    },
+    "source": {
+      "kind": "local",
+      "label": "本地",
+      "name": "slim-markers"
+    },
+    "hover": null,
+    "undo": 0,
+    "redo": 0,
+    "dirty": false,
+    "apiMode": "browser",
+    "autoSaveEnabled": true,
+    "saveState": "idle",
+    "webglOK": true,
+    "saveText": "草稿已保存 12-21 22:09",
+    "skinName": "slim-markers",
+    "skinBadge": "本地",
+    "hoverInfo": "在模型上移动查看对应像素",
+    "modal": null
+  },
+  "autoSlim": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:09",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    }
+  },
+  "autoBack": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 2,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:09",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "classic",
+      "armLayout": "classic",
+      "mismatch": false
+    }
+  },
+  "manualConvert": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 1,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:09",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    },
+    "rightArmFront": [
+      154,
+      99,
+      36,
+      255
+    ],
+    "rightArmBack": [
+      255,
+      250,
+      200,
+      255
+    ],
+    "dead54": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "dead55": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "leftArmFront": [
+      0,
+      0,
+      117,
+      255
+    ],
+    "leftArmBack": [
+      128,
+      128,
+      128,
+      255
+    ],
+    "deadLeft": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "deadLeft47": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "classicBackCols": [
+      [
+        255,
+        250,
+        200,
+        255
+      ],
+      [
+        255,
+        250,
+        200,
+        255
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "zoom1": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1.5,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:09",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "view": {
+      "fit": 8,
+      "scale": 12,
+      "offsetX": -62.40625,
+      "offsetY": -84.75,
+      "W": 643.1875,
+      "H": 598.5,
+      "texSize": 768,
+      "rect": {
+        "left": 30,
+        "top": 241.5,
+        "width": 643.1875,
+        "height": 598.5
+      }
+    }
+  },
+  "pan": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": true,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1.5,
+      "pan2d": {
+        "x": 60,
+        "y": 50
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "local",
+        "label": "本地",
+        "name": "classic-markers"
+      },
+      "hover": {
+        "part": "body",
+        "layer": "base",
+        "face": "front",
+        "tx": 27,
+        "ty": 28,
+        "source": "2d"
+      },
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "browser",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:09",
+      "skinName": "classic-markers",
+      "skinBadge": "本地",
+      "hoverInfo": "躯干 · 正面 · 基础层 · (27, 28)",
+      "modal": null
+    },
+    "view": {
+      "fit": 8,
+      "scale": 12,
+      "offsetX": -2.40625,
+      "offsetY": -34.75,
+      "W": 643.1875,
+      "H": 598.5,
+      "texSize": 768,
+      "rect": {
+        "left": 30,
+        "top": 241.5,
+        "width": 643.1875,
+        "height": 598.5
+      }
+    }
+  },
+  "zoomFit": 1,
+  "helpOpen": {
+    "modal": "helpDialog",
+    "title": "使用说明与快捷键"
+  },
+  "loadDialog": {
+    "modal": "loadDialog",
+    "officialNote": "当前不是通过启动器打开：官网查询会改走第三方镜像 PlayerDB，稳定性和隐私取决于第三方。要直连 Mojang，请用 启动皮肤工坊.bat 打开。",
+    "littleNote": "LittleSkin 拒绝 file:// 来源的请求，当前无法在线读取。请使用 启动皮肤工坊.bat 打开，或先加载官网/本地文件。",
+    "littleDisabled": true
+  },
+  "exportInfo": {
+    "download": "classic-markers-20261221-2209.png",
+    "bytes": 1928,
+    "magic": [
+      137,
+      80,
+      78,
+      71,
+      13,
+      10,
+      26,
+      10
+    ],
+    "toast": [
+      "已导出 classic-markers-20261221-2209.png"
+    ]
+  },
+  "errors": []
+}

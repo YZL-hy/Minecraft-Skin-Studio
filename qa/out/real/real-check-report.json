@@ -1,0 +1,787 @@
+{
+  "ok": true,
+  "harness": {
+    "name": "qa/real-check.mjs",
+    "version": "1.0.0"
+  },
+  "startedAt": "2026-12-21T14:09:46.482Z",
+  "durationMs": 5083,
+  "browser": {
+    "name": "chrome",
+    "product": "Chrome/158.0.8127.109",
+    "pid": 125264,
+    "port": 58714,
+    "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "owned": true
+  },
+  "options": {
+    "browser": "chrome",
+    "skipWebgl": false
+  },
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "failedSteps": []
+  },
+  "steps": [
+    {
+      "name": "launch",
+      "ok": true,
+      "ms": 523,
+      "detail": {
+        "summary": "Chrome/158.0.8127.109 pid=125264 port=58714",
+        "pid": 125264,
+        "port": 58714,
+        "product": "Chrome/158.0.8127.109"
+      }
+    },
+    {
+      "name": "webgl",
+      "ok": true,
+      "ms": 639,
+      "detail": {
+        "summary": "webgl2 · ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) · colors=4 · glError=0",
+        "result": {
+          "ok": true,
+          "ready": true,
+          "primary": "webgl2",
+          "contexts": {
+            "webgl2": true,
+            "webgl": true,
+            "experimental": true,
+            "primary-type": "webgl2"
+          },
+          "contextCreationErrors": [],
+          "renderer": "WebKit WebGL",
+          "vendor": "WebKit",
+          "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "unmaskedVendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxViewportDims": [
+            8192,
+            8192
+          ],
+          "contextAttributes": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "default",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          },
+          "contextLost": false,
+          "shaderCompiled": true,
+          "programLinked": true,
+          "textureUploaded": true,
+          "drawOk": true,
+          "glError": 0,
+          "quadrants": {
+            "bottom-left": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "bottom-right": [
+              0,
+              255,
+              0,
+              255
+            ],
+            "top-left": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "top-right": [
+              255,
+              255,
+              0,
+              255
+            ],
+            "center": [
+              255,
+              255,
+              0,
+              255
+            ]
+          },
+          "distinctColors": 4,
+          "nonBlackSamples": 5,
+          "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+          "errors": [],
+          "elapsedMs": 365.4,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        "screenshot": {
+          "path": "C:\\path\\to\\workspace\\qa\\out\\real\\webgl.png",
+          "bytes": 42847,
+          "width": 1440,
+          "height": 900
+        }
+      }
+    },
+    {
+      "name": "interaction-clean",
+      "ok": true,
+      "ms": 906,
+      "detail": {
+        "summary": "title=QA Interaction Probe · console=1 · pageErrors=0",
+        "info": {
+          "title": "QA Interaction Probe",
+          "ready": true,
+          "delayed": true,
+          "canvas": 0,
+          "target": true,
+          "file": true,
+          "text": true
+        },
+        "screenshot": {
+          "path": "C:\\path\\to\\workspace\\qa\\out\\real\\interaction-initial.png",
+          "bytes": 46093,
+          "width": 1440,
+          "height": 900
+        }
+      }
+    },
+    {
+      "name": "mouse",
+      "ok": true,
+      "ms": 564,
+      "detail": {
+        "summary": "counts={\"mousemove\":7,\"mousedown\":2,\"mouseup\":2,\"click\":2,\"wheel\":2} targetClicks=2 clickTrusted=yes",
+        "counts": {
+          "mousemove": 7,
+          "mousedown": 2,
+          "mouseup": 2,
+          "click": 2,
+          "wheel": 2
+        },
+        "targetClicks": 2
+      }
+    },
+    {
+      "name": "keyboard",
+      "ok": true,
+      "ms": 656,
+      "detail": {
+        "summary": "value=\"Ab1中文\" keydowns=8 inputEvents=6",
+        "value": "Ab1中文",
+        "keydowns": 8
+      }
+    },
+    {
+      "name": "file-input",
+      "ok": true,
+      "ms": 54,
+      "detail": {
+        "summary": "name=classic-markers.png size=1459 magic=\"89 50 4e 47 0d 0a 1a 0a\" dims=64x64 nativeChange=yes",
+        "nativeEvents": {
+          "input": 1,
+          "change": 1
+        },
+        "eventsDispatchedByHarness": false
+      }
+    },
+    {
+      "name": "console-and-pageerror",
+      "ok": true,
+      "ms": 697,
+      "detail": {
+        "summary": "pageErrors=2 consoleErr=1 logErr=1 unhandledRejection=true",
+        "pageErrors": 2,
+        "consoleErrors": 1,
+        "logErrors": 1,
+        "unhandledRejectionCaptured": true
+      }
+    },
+    {
+      "name": "dialog-dismiss",
+      "ok": true,
+      "ms": 346,
+      "detail": {
+        "summary": "message=\"QA confirm dialog?\" auto=dismiss confirm→false"
+      }
+    },
+    {
+      "name": "dialog-accept",
+      "ok": true,
+      "ms": 330,
+      "detail": {
+        "summary": "message=\"QA confirm dialog?\" auto=accept confirm→true"
+      }
+    },
+    {
+      "name": "cleanup",
+      "ok": true,
+      "ms": 2,
+      "detail": {
+        "cleanup": {
+          "owned": true,
+          "browserCloseRequested": true,
+          "pageBrowserCloseRequested": false,
+          "killed": false,
+          "exited": true,
+          "exitCode": 0,
+          "signal": null,
+          "profileDir": "C:\\path\\to\\workspace\\qa\\tmp\\profile-1797862186483-773074",
+          "profileRemoved": true,
+          "profileKept": false,
+          "disconnected": false
+        },
+        "exited": true,
+        "portClosed": true,
+        "profileRemoved": true,
+        "pid": 125264,
+        "port": 58714,
+        "summary": "pid=125264 已退出，port=58714 已关闭，profile 已删除"
+      }
+    }
+  ],
+  "evidence": {
+    "webgl": {
+      "ok": true,
+      "ready": true,
+      "primary": "webgl2",
+      "contexts": {
+        "webgl2": true,
+        "webgl": true,
+        "experimental": true,
+        "primary-type": "webgl2"
+      },
+      "contextCreationErrors": [],
+      "renderer": "WebKit WebGL",
+      "vendor": "WebKit",
+      "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "unmaskedVendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxViewportDims": [
+        8192,
+        8192
+      ],
+      "contextAttributes": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "contextLost": false,
+      "shaderCompiled": true,
+      "programLinked": true,
+      "textureUploaded": true,
+      "drawOk": true,
+      "glError": 0,
+      "quadrants": {
+        "bottom-left": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "bottom-right": [
+          0,
+          255,
+          0,
+          255
+        ],
+        "top-left": [
+          0,
+          0,
+          255,
+          255
+        ],
+        "top-right": [
+          255,
+          255,
+          0,
+          255
+        ],
+        "center": [
+          255,
+          255,
+          0,
+          255
+        ]
+      },
+      "distinctColors": 4,
+      "nonBlackSamples": 5,
+      "canvasPngDataUrlPrefix": "data:image/png;base64,iVBORw0KGg",
+      "errors": [],
+      "elapsedMs": 365.4,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+    },
+    "webglScreenshot": {
+      "path": "C:\\path\\to\\workspace\\qa\\out\\real\\webgl.png",
+      "bytes": 42847,
+      "width": 1440,
+      "height": 900
+    },
+    "cleanPage": {
+      "title": "QA Interaction Probe",
+      "ready": true,
+      "delayed": true,
+      "canvas": 0,
+      "target": true,
+      "file": true,
+      "text": true
+    },
+    "interactionInitialScreenshot": {
+      "path": "C:\\path\\to\\workspace\\qa\\out\\real\\interaction-initial.png",
+      "bytes": 46093,
+      "width": 1440,
+      "height": 900
+    },
+    "interactionFullScreenshot": {
+      "path": "C:\\path\\to\\workspace\\qa\\out\\real\\interaction-full.png",
+      "bytes": 50731,
+      "width": 1440,
+      "height": 1600
+    },
+    "mouse": {
+      "counts": {
+        "mousemove": 7,
+        "mousedown": 2,
+        "mouseup": 2,
+        "click": 2,
+        "wheel": 2
+      },
+      "targetClicks": 2,
+      "trusted": [
+        {
+          "target": "target",
+          "trusted": true,
+          "x": 200,
+          "y": 130
+        },
+        {
+          "target": "target",
+          "trusted": true,
+          "x": 200,
+          "y": 130
+        }
+      ],
+      "events": [
+        {
+          "type": "mouseup",
+          "t": 999,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "trusted": true
+        },
+        {
+          "type": "click",
+          "t": 999,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "trusted": true
+        },
+        {
+          "type": "mousemove",
+          "t": 1133,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "trusted": true
+        },
+        {
+          "type": "mousedown",
+          "t": 1134,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 1,
+          "trusted": true
+        },
+        {
+          "type": "mouseup",
+          "t": 1135,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "trusted": true
+        },
+        {
+          "type": "click",
+          "t": 1135,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "trusted": true
+        },
+        {
+          "type": "wheel",
+          "t": 1146,
+          "target": "text",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "deltaX": 0,
+          "deltaY": 120,
+          "trusted": true
+        },
+        {
+          "type": "wheel",
+          "t": 1250,
+          "target": "target",
+          "x": 200,
+          "y": 130,
+          "button": 0,
+          "buttons": 0,
+          "deltaX": 0,
+          "deltaY": -120,
+          "trusted": true
+        }
+      ],
+      "scrollY": 0
+    },
+    "keyboard": {
+      "value": "Ab1中文",
+      "inputCount": 6,
+      "keydowns": [
+        {
+          "key": "A",
+          "code": "KeyA",
+          "modifiers": {
+            "shift": true,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "b",
+          "code": "KeyB",
+          "modifiers": {
+            "shift": false,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "1",
+          "code": "Digit1",
+          "modifiers": {
+            "shift": false,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "!",
+          "code": "Digit1",
+          "modifiers": {
+            "shift": true,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "Backspace",
+          "code": "Backspace",
+          "modifiers": {
+            "shift": false,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "a",
+          "code": "KeyA",
+          "modifiers": {
+            "shift": false,
+            "ctrl": true,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "Enter",
+          "code": "Enter",
+          "modifiers": {
+            "shift": false,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        },
+        {
+          "key": "Tab",
+          "code": "Tab",
+          "modifiers": {
+            "shift": false,
+            "ctrl": false,
+            "alt": false,
+            "meta": false
+          },
+          "target": "text"
+        }
+      ],
+      "keyups": 8
+    },
+    "fileInput": {
+      "result": {
+        "selector": "#file",
+        "files": [
+          "C:\\path\\to\\workspace\\qa\\fixtures\\classic-markers.png"
+        ],
+        "names": [
+          "classic-markers.png"
+        ],
+        "count": 1,
+        "readbackCount": 1,
+        "inputClearedByPage": false,
+        "inputType": "file",
+        "multiple": false,
+        "eventsDispatchedByHarness": false,
+        "nativeEvents": {
+          "input": 1,
+          "change": 1
+        }
+      },
+      "pageInfo": {
+        "count": 1,
+        "names": [
+          "classic-markers.png"
+        ],
+        "sizes": [
+          1459
+        ],
+        "types": [
+          "image/png"
+        ],
+        "lastModified": [
+          1797861128710
+        ],
+        "ready": true,
+        "error": null,
+        "source": "change",
+        "magicHex": "89 50 4e 47 0d 0a 1a 0a",
+        "width": 64,
+        "height": 64
+      }
+    },
+    "afterInputScreenshot": {
+      "path": "C:\\path\\to\\workspace\\qa\\out\\real\\interaction-after-input.png",
+      "bytes": 62597,
+      "width": 1440,
+      "height": 900
+    },
+    "errors": {
+      "pageErrors": [
+        {
+          "name": null,
+          "message": "Uncaught Error: QA uncaught boom (errors=1)",
+          "text": "Uncaught Error: QA uncaught boom (errors=1)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 161,
+          "column": 13,
+          "frames": [
+            {
+              "functionName": "",
+              "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+              "line": 161,
+              "column": 13
+            }
+          ],
+          "at": 1797862190060
+        },
+        {
+          "name": null,
+          "message": "Uncaught (in promise) Error: QA unhandled rejection (errors=1)",
+          "text": "Uncaught (in promise) Error: QA unhandled rejection (errors=1)",
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 164,
+          "column": 22,
+          "frames": [
+            {
+              "functionName": "",
+              "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+              "line": 164,
+              "column": 22
+            }
+          ],
+          "at": 1797862190122
+        }
+      ],
+      "console": [
+        {
+          "type": "log",
+          "text": "QA interaction page ready",
+          "args": [
+            "QA interaction page ready"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 177,
+          "column": 11,
+          "at": 1797862187692
+        },
+        {
+          "type": "log",
+          "text": "QA interaction page ready",
+          "args": [
+            "QA interaction page ready"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 177,
+          "column": 11,
+          "at": 1797862189846
+        },
+        {
+          "type": "log",
+          "text": "QA console log (errors=1)",
+          "args": [
+            "QA console log (errors=1)"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 152,
+          "column": 15,
+          "at": 1797862189971
+        },
+        {
+          "type": "info",
+          "text": "QA console info (errors=1)",
+          "args": [
+            "QA console info (errors=1)"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 153,
+          "column": 15,
+          "at": 1797862189971
+        },
+        {
+          "type": "warning",
+          "text": "QA console warning (errors=1)",
+          "args": [
+            "QA console warning (errors=1)"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 154,
+          "column": 15,
+          "at": 1797862189971
+        },
+        {
+          "type": "error",
+          "text": "QA console error (errors=1)",
+          "args": [
+            "QA console error (errors=1)"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 155,
+          "column": 15,
+          "at": 1797862189971
+        },
+        {
+          "type": "log",
+          "text": "QA interaction page ready",
+          "args": [
+            "QA interaction page ready"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 177,
+          "column": 11,
+          "at": 1797862190545
+        },
+        {
+          "type": "log",
+          "text": "QA interaction page ready",
+          "args": [
+            "QA interaction page ready"
+          ],
+          "url": "file:///C:/path/to/workspace/qa/testpages/interaction.js",
+          "line": 177,
+          "column": 11,
+          "at": 1797862190888
+        }
+      ],
+      "logErrors": [
+        {
+          "level": "error",
+          "source": "network",
+          "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+          "url": "file:///C:/path/to/workspace/qa/testpages/qa-missing-resource-1797862189972.png",
+          "line": null,
+          "stackTrace": null,
+          "at": 1797862189972
+        }
+      ]
+    },
+    "dialogDismiss": {
+      "dialog": {
+        "type": "confirm",
+        "message": "QA confirm dialog?",
+        "defaultPrompt": "",
+        "url": "file:///C:/path/to/workspace/qa/testpages/interaction.html?dialog=1",
+        "at": 1797862190856,
+        "autoHandled": "dismiss"
+      },
+      "result": false,
+      "opened": true
+    },
+    "dialogAccept": {
+      "dialog": {
+        "type": "confirm",
+        "message": "QA confirm dialog?",
+        "defaultPrompt": "",
+        "url": "file:///C:/path/to/workspace/qa/testpages/interaction.html?dialog=1",
+        "at": 1797862191191,
+        "autoHandled": "accept"
+      },
+      "result": true
+    }
+  },
+  "cleanup": {
+    "owned": true,
+    "browserCloseRequested": true,
+    "pageBrowserCloseRequested": false,
+    "killed": false,
+    "exited": true,
+    "exitCode": 0,
+    "signal": null,
+    "profileDir": "C:\\path\\to\\workspace\\qa\\tmp\\profile-1797862186483-773074",
+    "profileRemoved": true,
+    "profileKept": false,
+    "disconnected": false
+  },
+  "exitCode": 0
+}

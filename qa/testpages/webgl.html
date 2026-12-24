@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA WebGL Check</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px;
+      font-family: "Cascadia Mono", Consolas, "Microsoft YaHei", monospace;
+      background: #0b1020; color: #e6edf7;
+      min-height: 100vh;
+    }
+    h1 { font-size: 20px; margin: 0 0 6px; font-weight: 700; letter-spacing: .5px; }
+    .sub { color: #8fa3bf; font-size: 12px; margin-bottom: 16px; }
+    .stage {
+      display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;
+    }
+    canvas#gl {
+      width: 320px; height: 320px; border-radius: 12px;
+      border: 1px solid #2a3a55; background: #05070f;
+      box-shadow: 0 10px 40px rgba(0,0,0,.45);
+    }
+    .panel {
+      flex: 1; min-width: 320px; max-width: 760px;
+      background: #111a2e; border: 1px solid #22314b; border-radius: 12px; padding: 14px 16px;
+    }
+    #status {
+      display: inline-block; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: #3a2a10; color: #ffd166; margin-bottom: 10px; font-size: 13px;
+    }
+    #status.ok { background: #103a2a; color: #6ee7b7; }
+    #status.fail { background: #3a1414; color: #fca5a5; }
+    pre#out {
+      margin: 0; white-space: pre-wrap; word-break: break-word;
+      font-size: 12px; line-height: 1.55; color: #cbdcf5;
+      max-height: 520px; overflow: auto;
+    }
+    .legend { margin-top: 10px; font-size: 12px; color: #8fa3bf; }
+    .swatches { display: flex; gap: 6px; margin-top: 8px; }
+    .swatches span { width: 22px; height: 22px; border-radius: 5px; border: 1px solid #ffffff22; }
+  </style>
+</head>
+<body>
+  <h1>QA WebGL Check</h1>
+  <div class="sub">最小无头 WebGL 验证页：编译着色器 → 上传 2×2 程序化贴图 → 绘制全屏四边形 → readPixels 检查四象限颜色。</div>
+  <div class="stage">
+    <canvas id="gl" width="320" height="320" aria-label="WebGL test canvas"></canvas>
+    <div class="panel">
+      <div id="status">检测中…</div>
+      <pre id="out">等待 WebGL 检测结果…</pre>
+      <div class="legend">预期四象限颜色：红 / 绿 / 蓝 / 黄（NEAREST 采样；具体上下顺序取决于纹理坐标，颜色集合应为 4 种）。</div>
+      <div class="swatches">
+        <span style="background:#ff0000"></span>
+        <span style="background:#00ff00"></span>
+        <span style="background:#0000ff"></span>
+        <span style="background:#ffff00"></span>
+      </div>
+    </div>
+  </div>
+  <script src="webgl.js"></script>
+</body>
+</html>

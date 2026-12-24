@@ -1,0 +1,280 @@
+{
+  "boot": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "demo",
+        "label": "示例",
+        "name": "苔原旅人"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "launcher",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿自动保存",
+      "skinName": "苔原旅人",
+      "skinBadge": "示例",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "title": "苔原旅人 · 皮肤工坊"
+  },
+  "launcherDialog": {
+    "modal": "loadDialog",
+    "officialNote": "已连接本地启动器，直接查询 Mojang 官方接口；只读取公开档案与皮肤纹理。",
+    "littleNote": "通过本地启动器查询 LittleSkin。请输入游戏角色名或角色 UUID，不是皮肤站账号名。",
+    "littleDisabled": false,
+    "apiMode": "launcher"
+  },
+  "notch": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "official",
+        "label": "官网",
+        "name": "Notch"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "launcher",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:10",
+      "skinName": "Notch",
+      "skinBadge": "官网",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toasts": [
+      "已载入官网皮肤：Notch",
+      "已载入旧版 64×32 皮肤并升级为 64×64。",
+      "按规范清理了 384 个叠加层底色像素。"
+    ],
+    "leftArmPixel": [
+      224,
+      166,
+      146,
+      255
+    ],
+    "rightArmPixel": [
+      238,
+      180,
+      159,
+      255
+    ],
+    "leftLegPixel": [
+      144,
+      144,
+      144,
+      255
+    ],
+    "legacyLower": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  "dream": {
+    "state": {
+      "loaded": true,
+      "model": "slim",
+      "armLayout": "slim",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "official",
+        "label": "官网",
+        "name": "Dream"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "launcher",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:10",
+      "skinName": "Dream",
+      "skinBadge": "官网",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "arm": {
+      "model": "slim",
+      "armLayout": "slim",
+      "mismatch": false
+    },
+    "toasts": [
+      "已载入官网皮肤：Dream · 自动识别为纤细模型"
+    ]
+  },
+  "little": {
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "littleskin",
+        "label": "LittleSkin",
+        "name": "notch"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "launcher",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:10",
+      "skinName": "notch",
+      "skinBadge": "LittleSkin",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": null
+    },
+    "toasts": [
+      "已载入官网皮肤：Dream · 自动识别为纤细模型",
+      "已载入LittleSkin皮肤：notch"
+    ]
+  },
+  "errorCase": {
+    "error": "查询内容格式不正确：请输入角色名（1-16 位字母、数字或下划线）或 32 位十六进制 UUID（可带连字符）。",
+    "btn": "加载",
+    "loading": false,
+    "state": {
+      "loaded": true,
+      "model": "classic",
+      "armLayout": "classic",
+      "armAutoConvert": false,
+      "layer": "base",
+      "tool": "brush",
+      "brushSize": 1,
+      "colorHex": "#E8B88F",
+      "opacity": 1,
+      "mirrorMode": "off",
+      "guide": true,
+      "showOverlay": false,
+      "overlayHighlight": true,
+      "zoom2d": 1,
+      "pan2d": {
+        "x": 0,
+        "y": 0
+      },
+      "view3d": {
+        "yaw": -0.48,
+        "pitch": 0.18,
+        "dist": 78
+      },
+      "source": {
+        "kind": "littleskin",
+        "label": "LittleSkin",
+        "name": "notch"
+      },
+      "hover": null,
+      "undo": 0,
+      "redo": 0,
+      "dirty": false,
+      "apiMode": "launcher",
+      "autoSaveEnabled": true,
+      "saveState": "idle",
+      "webglOK": true,
+      "saveText": "草稿已保存 12-21 22:10",
+      "skinName": "notch",
+      "skinBadge": "LittleSkin",
+      "hoverInfo": "在模型上移动查看对应像素",
+      "modal": "loadDialog"
+    }
+  },
+  "errors": []
+}

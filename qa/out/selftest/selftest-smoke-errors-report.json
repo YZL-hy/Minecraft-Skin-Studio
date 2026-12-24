@@ -1,0 +1,268 @@
+{
+  "ok": true,
+  "harness": {
+    "name": "qa/smoke.mjs",
+    "version": "1.0.0"
+  },
+  "url": "http://mock.local/errors?errors=1",
+  "finalUrl": "http://mock.local/errors?errors=1",
+  "title": "Mock CDP Page [errors]",
+  "browser": {
+    "name": "attached",
+    "product": "MockCDP/1.0 (qa mock-browser)",
+    "pid": null,
+    "port": 65052,
+    "owned": false,
+    "executablePath": null
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1,
+    "mobile": false
+  },
+  "waits": [],
+  "screenshot": {
+    "path": "C:\\path\\to\\workspace\\qa\\out\\selftest\\selftest-smoke-errors-initial.png",
+    "bytes": 1459,
+    "width": 1440,
+    "height": 900,
+    "format": "png"
+  },
+  "pageInfo": {
+    "title": "Mock CDP Page [errors]",
+    "readyState": "complete",
+    "innerWidth": 1440,
+    "innerHeight": 900,
+    "bodyScrollHeight": 1600,
+    "canvasCount": 0,
+    "visibleCanvasCount": 0,
+    "buttonCount": 0,
+    "linkCount": 0,
+    "inputCount": 2,
+    "bodyTextLength": 31
+  },
+  "mouse": {
+    "tested": true,
+    "ok": true,
+    "point": {
+      "x": 720,
+      "y": 450
+    },
+    "pointMethod": "grid",
+    "pointTarget": "div#app",
+    "pointInteractive": false,
+    "clickAttempted": true,
+    "clickSkipped": false,
+    "checks": {
+      "mousemove": true,
+      "wheel": true,
+      "mousedown": true,
+      "mouseup": true,
+      "click": true
+    },
+    "counts": {
+      "mousemove": 14,
+      "mousedown": 2,
+      "mouseup": 2,
+      "click": 2,
+      "wheel": 4
+    },
+    "last": {
+      "mousemove": {
+        "x": 720,
+        "y": 450,
+        "button": 0,
+        "buttons": 0,
+        "target": "app"
+      },
+      "mousedown": {
+        "x": 720,
+        "y": 450,
+        "button": "left",
+        "buttons": 1,
+        "target": "app"
+      },
+      "mouseup": {
+        "x": 720,
+        "y": 450,
+        "button": "left",
+        "buttons": 0,
+        "target": "app"
+      },
+      "click": {
+        "x": 720,
+        "y": 450,
+        "button": "left",
+        "buttons": 0,
+        "target": "app"
+      },
+      "wheel": {
+        "x": 720,
+        "y": 450,
+        "button": 0,
+        "buttons": 0,
+        "deltaY": -120,
+        "target": "app"
+      }
+    }
+  },
+  "console": [
+    {
+      "type": "log",
+      "text": "QA interaction page ready",
+      "args": [
+        "QA interaction page ready"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281866
+    },
+    {
+      "type": "log",
+      "text": "QA console log (errors=1)",
+      "args": [
+        "QA console log (errors=1)"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281896
+    },
+    {
+      "type": "info",
+      "text": "QA console info (errors=1)",
+      "args": [
+        "QA console info (errors=1)"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281896
+    },
+    {
+      "type": "warning",
+      "text": "QA console warning (errors=1)",
+      "args": [
+        "QA console warning (errors=1)"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281896
+    },
+    {
+      "type": "error",
+      "text": "QA console error (errors=1)",
+      "args": [
+        "QA console error (errors=1)"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281896
+    },
+    {
+      "type": "error",
+      "text": "Uncaught Error: QA uncaught boom (errors=1)",
+      "args": [
+        "Uncaught Error: QA uncaught boom (errors=1)"
+      ],
+      "url": "http://mock.local/errors?errors=1",
+      "line": 1,
+      "column": 1,
+      "at": 1797862281970
+    }
+  ],
+  "pageErrors": [
+    {
+      "name": "Error",
+      "message": "Error: QA uncaught boom (errors=1)\n    at mock-browser:42:7",
+      "text": "Uncaught",
+      "url": "http://mock.local/errors?errors=1",
+      "line": 42,
+      "column": 7,
+      "frames": [
+        {
+          "functionName": "",
+          "url": "http://mock.local/errors?errors=1",
+          "line": 42,
+          "column": 7
+        }
+      ],
+      "at": 1797862281970
+    },
+    {
+      "name": "Error",
+      "message": "Error: QA unhandled rejection (errors=1)\n    at mock-browser:11:3",
+      "text": "Uncaught (in promise)",
+      "url": "http://mock.local/errors?errors=1",
+      "line": 11,
+      "column": 3,
+      "frames": [
+        {
+          "functionName": "",
+          "url": "http://mock.local/errors?errors=1",
+          "line": 11,
+          "column": 3
+        }
+      ],
+      "at": 1797862282034
+    }
+  ],
+  "dialogs": [],
+  "logs": [
+    {
+      "level": "error",
+      "source": "network",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://mock.local/qa-missing-resource.png",
+      "line": 1,
+      "stackTrace": null,
+      "at": 1797862282048
+    }
+  ],
+  "network": {
+    "requestCount": 2,
+    "responseCount": 2,
+    "failedRequests": [],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "http://mock.local/errors?errors=1",
+        "resourceType": "Document"
+      },
+      {
+        "method": "GET",
+        "url": "/mock.css",
+        "resourceType": "Stylesheet"
+      }
+    ]
+  },
+  "errorChecks": {
+    "pageErrorCount": 2,
+    "consoleErrorCount": 2,
+    "logErrorCount": 1,
+    "failedRequestCount": 0,
+    "hasErrors": true
+  },
+  "failedByErrors": true,
+  "mouseFailed": false,
+  "cleanup": {
+    "owned": false,
+    "browserCloseRequested": false,
+    "pageBrowserCloseRequested": false,
+    "killed": false,
+    "exited": false,
+    "exitCode": null,
+    "signal": null,
+    "profileDir": null,
+    "profileRemoved": false,
+    "profileKept": false,
+    "disconnected": true
+  },
+  "durationMs": 1103,
+  "exitCode": 3,
+  "reportPath": "C:\\path\\to\\workspace\\qa\\out\\selftest\\selftest-smoke-errors-report.json"
+}
