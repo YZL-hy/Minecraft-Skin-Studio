@@ -138,6 +138,9 @@ node qa/color-tab-check.mjs
 
 # 应用冒烟（需先启动本地服务或直接指定 HTML）
 node qa/smoke.mjs --url "MC皮肤工坊/MC皮肤工坊.html" --fail-on-error --name v11-smoke
+
+# GitHub Pages 在线预览：官网 PlayerDB 回退（需公网；不属于 73 项离线套件）
+node qa/pages-online-check.mjs
 ```
 
 在 Windows 的受限沙箱/终端中，Chrome 可能因命名管道/进程句柄权限无法启动；请在普通终端运行真实浏览器测试。详细环境说明与历史证据见 [`qa/README.md`](qa/README.md)。
@@ -152,8 +155,9 @@ node qa/smoke.mjs --url "MC皮肤工坊/MC皮肤工坊.html" --fail-on-error --n
 | 导出保真 | 64×64 PNG 解码后与状态像素 **4096 像素差异 0**；仅 (40,14) 为 `0,255,255,128` | [`qa/color-tab-report.md`](qa/color-tab-report.md) §5、[`qa/out/final/export-fidelity.png`](qa/out/final/export-fidelity.png) |
 | 本地服务 | `server.py --version` 与 `/api/health` 均为 `1.1.0`；启动器参数透传正常 | [`qa/color-tab-report.md`](qa/color-tab-report.md) §5 |
 | 构建一致性 | 274,004 bytes；SHA-256 `a06d9dfc…c72f50`；页面无外部脚本/占位符 | 上述验收报告 |
+| GitHub Pages 在线预览 | 根地址自动跳转；真实 Chrome 加载示例、WebGL 正常；官网 **Notch** 经 PlayerDB 加载成功；0 JS 异常。静态模式有 2 个预期网络 404（`/api/health`、`/favicon.ico`） | [`qa/pages-report.md`](qa/pages-report.md)、[`qa/out/pages/`](qa/out/pages) |
 
-> **范围说明**：`qa/audit-report.md` 中的独立审查针对 **v1.0.0**（236,337 bytes）；v1.1.0 新增功能做了专项验收与回归，**没有进行第二轮独立审查**。`qa/color-tab-report.md` 明确记录了这一边界。QA 在无头 Chrome + SwiftShader 环境中执行，未覆盖真实 GPU 与 Firefox/Safari 的完整矩阵。
+> **范围说明**：`qa/audit-report.md` 中的独立审查针对 **v1.0.0**（236,337 bytes）；v1.1.0 新增功能做了专项验收与回归，**没有进行第二轮独立审查**。`qa/color-tab-report.md` 明确记录了这一边界。Pages 部署另见 [`qa/pages-report.md`](qa/pages-report.md)。QA 在无头 Chrome + SwiftShader 环境中执行，未覆盖真实 GPU 与 Firefox/Safari 的完整矩阵。
 >
 > **公开仓库处理**：为保护隐私，文档与 `qa/out/` 历史记录中的本机用户名、桌面目录和临时 profile 路径已替换为 `C:\path\to\workspace` 等占位路径，5 个 UTF-16LE 日志/证据文件已转为 UTF-8；应用代码、测试脚本、测试数据与技术结论未改动，成品 HTML 的 SHA-256 保持不变。详见 [`qa/README.md`](qa/README.md) 顶部说明。
 

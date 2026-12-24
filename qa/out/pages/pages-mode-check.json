@@ -1,0 +1,199 @@
+{
+  "ok": true,
+  "harness": {
+    "name": "qa/cdp.mjs",
+    "version": "1.0.0"
+  },
+  "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/",
+  "finalUrl": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+  "title": "苔原旅人 · 皮肤工坊",
+  "browser": {
+    "name": "chrome",
+    "product": "Chrome/158.0.8127.109",
+    "protocolVersion": "1.3",
+    "pid": 107536,
+    "port": 53136,
+    "owned": true,
+    "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "targetId": "2F1582B9CCACEBD19EE3554C947900EA",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1,
+    "mobile": false
+  },
+  "screenshot": null,
+  "waits": [
+    {
+      "type": "function",
+      "expression": "window.__skinStudio && window.__skinStudio.ready === true",
+      "value": true
+    }
+  ],
+  "actions": [],
+  "evalBefore": [],
+  "evals": [
+    {
+      "expression": "(() => { const s = window.__skinStudio.getState(); return { href: location.href, title: document.title, version: window.__skinStudio.version, ready: window.__skinStudio.ready, apiMode: s.apiMode, loaded: s.loaded, webglOK: s.webglOK, skinName: s.skinName, source: s.source, modal: s.modal, officialNote: (document.getElementById('officialNote')||{}).textContent || '', littleNote: (document.getElementById('littleNote')||{}).textContent || '', scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth, bodyText: document.body.innerText.slice(0,120) }; })()",
+      "value": {
+        "href": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+        "title": "苔原旅人 · 皮肤工坊",
+        "version": "1.1.0",
+        "ready": true,
+        "apiMode": "browser",
+        "loaded": true,
+        "webglOK": true,
+        "skinName": "苔原旅人",
+        "source": {
+          "kind": "demo",
+          "label": "示例",
+          "name": "苔原旅人"
+        },
+        "modal": null,
+        "officialNote": "当前不是通过启动器打开：官网查询会改走第三方镜像 PlayerDB，稳定性和隐私取决于第三方。要直连 Mojang，请用 启动皮肤工坊.bat 打开。",
+        "littleNote": "LittleSkin 拒绝 file:// 来源的请求，当前无法在线读取。请使用 启动皮肤工坊.bat 打开，或先加载官网/本地文件。",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "bodyText": "皮肤工坊\nMINECRAFT SKIN STUDIO\n正在编辑\n苔原旅人\n示例\n加载皮肤\n导出 PNG\nTEXTURE\n2D 展开图\n64 × 64\n分区提示\n笔刷\n1\n2\n4\n镜像\n关闭\n当前面\n身体左右\n缩放\n−\n100%\n+\n适应\n不"
+      }
+    }
+  ],
+  "console": [],
+  "pageErrors": [],
+  "dialogs": [],
+  "logs": [
+    {
+      "level": "error",
+      "source": "network",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://yzl-hy.github.io/api/health",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115611602
+    },
+    {
+      "level": "error",
+      "source": "network",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://yzl-hy.github.io/favicon.ico",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115611624
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x554400625600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115612444
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x554400625600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115612444
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x554400625600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115612588
+    },
+    {
+      "level": "warning",
+      "source": "rendering",
+      "text": "[.WebGL-0x554400625600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+      "line": null,
+      "stackTrace": null,
+      "at": 1798115612589
+    }
+  ],
+  "network": {
+    "requestCount": 5,
+    "responseCount": 4,
+    "failedRequests": [],
+    "requests": [
+      {
+        "method": "GET",
+        "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/",
+        "resourceType": "Document"
+      },
+      {
+        "method": "GET",
+        "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+        "resourceType": "Document"
+      },
+      {
+        "method": "GET",
+        "url": "https://yzl-hy.github.io/favicon.ico",
+        "resourceType": "Other"
+      },
+      {
+        "method": "GET",
+        "url": "https://yzl-hy.github.io/api/health",
+        "resourceType": "Fetch"
+      },
+      {
+        "method": "GET",
+        "url": "https://yzl-hy.github.io/favicon.ico",
+        "resourceType": "Other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/",
+        "status": 200,
+        "mimeType": "text/html"
+      },
+      {
+        "url": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+        "status": 200,
+        "mimeType": "text/html"
+      },
+      {
+        "url": "https://yzl-hy.github.io/api/health",
+        "status": 404,
+        "mimeType": "text/html"
+      },
+      {
+        "url": "https://yzl-hy.github.io/favicon.ico",
+        "status": 404,
+        "mimeType": "text/html"
+      }
+    ]
+  },
+  "errorChecks": {
+    "pageErrorCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 2,
+    "failedRequestCount": 0,
+    "hasErrors": true
+  },
+  "failedByErrors": false,
+  "cleanup": {
+    "owned": true,
+    "browserCloseRequested": true,
+    "pageBrowserCloseRequested": false,
+    "killed": false,
+    "exited": true,
+    "exitCode": 0,
+    "signal": null,
+    "profileDir": "C:\\path\\to\\workspace\\projects\\Minecraft皮肤编辑器\\qa\\tmp\\profile-1798115610315-efca98",
+    "profileRemoved": true,
+    "profileKept": false,
+    "disconnected": false
+  },
+  "durationMs": 2659,
+  "exitCode": 0
+}

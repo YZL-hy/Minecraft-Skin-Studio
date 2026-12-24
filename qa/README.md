@@ -16,6 +16,7 @@
 | 无头 WebGL 有效 flags 矩阵 | [`webgl-check.mjs`](webgl-check.mjs) |
 | 应用冒烟测试（初始截图 + 页面信息 + 安全选点鼠标/滚轮 + console/errors） | [`smoke.mjs`](smoke.mjs) |
 | Tab 图层切换 + RGB/HSV 精细调色盘验收（真实 Chrome；73 项） | [`color-tab-check.mjs`](color-tab-check.mjs)、[`color-tab-report.md`](color-tab-report.md) |
+| GitHub Pages 在线预览验收（根跳转、静态模式、官网 PlayerDB 回退） | [`pages-online-check.mjs`](pages-online-check.mjs)、[`pages-report.md`](pages-report.md) |
 | 不依赖真实 Chrome 的协议/CLI/清理自测（mock CDP 服务器） | [`selftest.mjs`](selftest.mjs)、[`tests/mock-browser.mjs`](tests/mock-browser.mjs) |
 | Pillow 测试贴图生成器 + 校验 | [`make-fixtures.py`](make-fixtures.py)、[`fixtures/`](fixtures/) |
 | 最小 WebGL / 交互测试页 | [`testpages/`](testpages/) |
@@ -53,6 +54,8 @@ node qa/color-tab-check.mjs
 ```
 
 > v1.1.0 验收产物：`out/feature/color-tab-report.json`、`out/feature/*.png`、`out/feature/v11-smoke-report.json`；摘要见 [`color-tab-report.md`](color-tab-report.md)，精选截图在 `out/final/09`–`14`。
+>
+> GitHub Pages 在线预览验收产物：`out/pages/`、[`pages-report.md`](pages-report.md)；复现脚本 [`pages-online-check.mjs`](pages-online-check.mjs) 需要真实 Chrome 与公网，不属于 73 项离线套件。
 
 > **重要环境说明**：在 DSH 的 `workspace-write` 沙箱中，Chrome/Edge 因命名管道/进程句柄被拒绝而**无法启动**
 >（详见 §2 与 [`out/evidence/sandbox-block-note.md`](out/evidence/sandbox-block-note.md)）。
@@ -72,6 +75,8 @@ qa/
 ├─ smoke.mjs                  应用冒烟测试（截图/页面信息/鼠标滚轮/console/errors）
 ├─ color-tab-check.mjs        v1.1.0 Tab 图层切换 + RGB/HSV 调色盘验收（真实 Chrome，73 项）
 ├─ color-tab-report.md        v1.1.0 功能验收摘要与截图索引
+├─ pages-online-check.mjs     GitHub Pages 预览验收（跳转、静态模式、官网 PlayerDB 回退；真实 Chrome + 公网）
+├─ pages-report.md            GitHub Pages 源码部署验收摘要与证据索引
 ├─ make-fixtures.py           Pillow 标记贴图生成 + 逐像素校验 + manifest/README
 ├─ README.md                  本文件
 ├─ fixtures/
@@ -91,6 +96,7 @@ qa/
 │  ├─ selftest-report.json / selftest.log
 │  ├─ webgl-matrix.json / webgl/*.png（真实运行产物）
 │  ├─ real/real-check-report.json / *.png（真实运行产物）
+│  ├─ pages/                  GitHub Pages 预览验收产物（report、模式检查、在线回退、截图）
 │  └─ evidence/               沙箱阻塞证据（sandbox-block-*）
 └─ tmp/                       临时 profile（默认自动删除；保持为空）
 ```

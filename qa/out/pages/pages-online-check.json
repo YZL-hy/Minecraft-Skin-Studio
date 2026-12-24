@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "apiMode": "browser",
+  "source": {
+    "kind": "official",
+    "label": "官网",
+    "name": "Notch"
+  },
+  "model": "classic",
+  "loaded": true,
+  "skinName": "Notch",
+  "modal": null,
+  "error": null,
+  "finalUrl": "https://yzl-hy.github.io/Minecraft-Skin-Studio/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A/MC%E7%9A%AE%E8%82%A4%E5%B7%A5%E5%9D%8A.html",
+  "title": "Notch · 皮肤工坊",
+  "screenshot": {
+    "path": "qa/out/pages/pages-online-official.png",
+    "bytes": 374546,
+    "width": 1440,
+    "height": 900
+  }
+}
